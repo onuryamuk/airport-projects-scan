@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-28T14:53:24",
+  "generated": "2026-11-29T14:52:24",
   "candidates": [
     {
       "title": "YouGov poll for Heathrow finds 68% of surveyed MPs back third runway",
@@ -80,32 +80,42 @@
       "note": "Review: is this a material development (new stage, award, value, date) or a republished item?"
     },
     {
-      "title": "United Airlines and MWAA unveil new concourse at Washington Dulles International Airport",
-      "link": "https://www.futuretravelexperience.com/2026/11/united-airlines-and-mwaa-unveil-new-concourse-at-washington-dulles-international-airport/",
-      "published": "Thu, 26 Nov 2026 11:51:17 +0000",
+      "title": "Tampa International Airport introduces dedicated CLEAR+ Lanes and automated eGates",
+      "link": "https://www.futuretravelexperience.com/2026/11/tampa-international-airport-introduces-dedicated-clear-lanes-and-automated-egates/",
+      "published": "Sun, 29 Nov 2026 07:56:31 +0000",
       "source": "Future Travel Experience",
       "matched_projects": [
-        "NA-US-IAH-TB"
+        "NA-US-TPA-AIRSIDED"
       ],
       "note": "Review: is this a material development (new stage, award, value, date) or a republished item?"
     },
     {
-      "title": "Chicago O’Hare breaks ground on $917 million Concourse E project to add 24 gates and expand capacity",
-      "link": "https://www.futuretravelexperience.com/2026/11/chicago-ohare-breaks-ground-on-917-million-concourse-e-project-to-add-24-gates-and-expand-capacity/",
-      "published": "Thu, 26 Nov 2026 11:45:36 +0000",
+      "title": "Brisbane Airport unveils major retail expansion as part of $5 billion Future BNE transformation",
+      "link": "https://www.futuretravelexperience.com/2026/11/brisbane-airport-unveils-major-retail-expansion-as-part-of-5-billion-future-bne-transformation/",
+      "published": "Sun, 29 Nov 2026 07:51:13 +0000",
       "source": "Future Travel Experience",
       "matched_projects": [
-        "NA-US-ORD-TAP"
+        "AU-QLD-BNE-MP26"
       ],
       "note": "Review: is this a material development (new stage, award, value, date) or a republished item?"
     },
     {
-      "title": "Western Sydney International Airport unveils premium passenger experience with new Rayleigh Lounge",
-      "link": "https://www.futuretravelexperience.com/2026/11/western-sydney-international-airport-unveils-premium-passenger-experience-with-new-rayleigh-lounge/",
-      "published": "Thu, 26 Nov 2026 11:41:00 +0000",
+      "title": "Toronto Pearson brings new levels of comfort and convenience with private airport suites",
+      "link": "https://www.futuretravelexperience.com/2026/11/toronto-pearson-brings-new-levels-of-comfort-and-convenience-with-private-airport-suites/",
+      "published": "Sun, 29 Nov 2026 07:46:48 +0000",
       "source": "Future Travel Experience",
       "matched_projects": [
-        "AU-NSW-WSI-OPEN"
+        "NA-CA-YYZ-LIFT"
+      ],
+      "note": "Review: is this a material development (new stage, award, value, date) or a republished item?"
+    },
+    {
+      "title": "ACI Airports Innovate 2026 kicks off in Barcelona with focus on AI, Net-Zero, and operational efficiency",
+      "link": "https://aci.aero/2026/11/23/aci-airports-innovate-2026-kicks-off-in-barcelona-with-focus-on-ai-net-zero-and-operational-efficiency/",
+      "published": "Mon, 23 Nov 2026 14:54:12 +0000",
+      "source": "ACI World",
+      "matched_projects": [
+        "EU-ES-BCN-DORA3"
       ],
       "note": "Review: is this a material development (new stage, award, value, date) or a republished item?"
     },
