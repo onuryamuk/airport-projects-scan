@@ -1,5 +1,4 @@
 {
-  "generated": "2026-11-29T14:52:24",
   "candidates": [
     {
       "title": "YouGov poll for Heathrow finds 68% of surveyed MPs back third runway",
@@ -22,8 +21,8 @@
       "note": "Review: is this a material development (new stage, award, value, date) or a republished item?"
     },
     {
-      "title": "Port Polska awards JSK Architects contract to design new airport’s air traffic control tower",
-      "link": "https://www.internationalairportreview.com/port-polska-awards-jsk-architects-contract-to-design-new-airports-air-traffic-control-tower/2137123.article",
+      "title": "Zurich Airport opens first of two new rapid exit taxiways on runway 34",
+      "link": "https://www.internationalairportreview.com/zurich-airport-opens-first-of-two-new-rapid-exit-taxiways-on-runway-34/2137131.article",
       "published": "",
       "source": "International Airport Review (homepage)",
       "matched_projects": [
@@ -80,6 +79,16 @@
       "note": "Review: is this a material development (new stage, award, value, date) or a republished item?"
     },
     {
+      "title": "Dubai awards AED 56.5bn in contracts for Al Maktoum International Airport",
+      "link": "https://www.constructionweekonline.com/people/appointments/dubai-awards-aed-56-5bn-in-contracts-for-al-maktoum-international-airport",
+      "published": "Thu, 26 Nov 2026 09:29:21 +0000",
+      "source": "Construction Week Online",
+      "matched_projects": [
+        "ME-AE-DWC-EXP"
+      ],
+      "note": "Review: is this a material development (new stage, award, value, date) or a republished item?"
+    },
+    {
       "title": "Tampa International Airport introduces dedicated CLEAR+ Lanes and automated eGates",
       "link": "https://www.futuretravelexperience.com/2026/11/tampa-international-airport-introduces-dedicated-clear-lanes-and-automated-egates/",
       "published": "Sun, 29 Nov 2026 07:56:31 +0000",
@@ -110,16 +119,6 @@
       "note": "Review: is this a material development (new stage, award, value, date) or a republished item?"
     },
     {
-      "title": "ACI Airports Innovate 2026 kicks off in Barcelona with focus on AI, Net-Zero, and operational efficiency",
-      "link": "https://aci.aero/2026/11/23/aci-airports-innovate-2026-kicks-off-in-barcelona-with-focus-on-ai-net-zero-and-operational-efficiency/",
-      "published": "Mon, 23 Nov 2026 14:54:12 +0000",
-      "source": "ACI World",
-      "matched_projects": [
-        "EU-ES-BCN-DORA3"
-      ],
-      "note": "Review: is this a material development (new stage, award, value, date) or a republished item?"
-    },
-    {
       "title": "heathrow:press-release Airports in every nation and region of the UK confirm their support for Heathrow expansion  23 October, 2026",
       "link": "https://mediacentre.heathrow.com/pressrelease/detail/26442",
       "published": "",
@@ -129,5 +128,6 @@
       ],
       "note": "Review: is this a material development (new stage, award, value, date) or a republished item?"
     }
-  ]
+  ],
+  "generated": "2026-11-30T18:00:38"
 }
