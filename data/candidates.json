@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02T00:52:49",
+  "generated": "2026-12-03T06:01:41",
   "candidates": [
     {
       "title": "Milan Malpensa invests €100m in Terminal 1 expansion",
@@ -89,22 +89,13 @@
       "note": "Review: is this a material development (new stage, award, value, date) or a republished item?"
     },
     {
-      "title": "Tampa International Airport introduces dedicated CLEAR+ Lanes and automated eGates",
-      "link": "https://www.futuretravelexperience.com/2026/11/tampa-international-airport-introduces-dedicated-clear-lanes-and-automated-egates/",
-      "published": "Sun, 29 Nov 2026 07:56:31 +0000",
+      "title": "JFK Airport’s $4.2 billion Terminal 6 opens, bringing a new era of passenger experience, technology and design",
+      "link": "https://www.futuretravelexperience.com/2026/12/jfk-airports-4-2-billion-terminal-6-opens-bringing-a-new-era-of-passenger-experience-technology-and-design/",
+      "published": "Wed, 02 Dec 2026 09:34:48 +0000",
       "source": "Future Travel Experience",
       "matched_projects": [
-        "NA-US-TPA-AIRSIDED"
-      ],
-      "note": "Review: is this a material development (new stage, award, value, date) or a republished item?"
-    },
-    {
-      "title": "Brisbane Airport unveils major retail expansion as part of $5 billion Future BNE transformation",
-      "link": "https://www.futuretravelexperience.com/2026/11/brisbane-airport-unveils-major-retail-expansion-as-part-of-5-billion-future-bne-transformation/",
-      "published": "Sun, 29 Nov 2026 07:51:13 +0000",
-      "source": "Future Travel Experience",
-      "matched_projects": [
-        "AU-QLD-BNE-MP26"
+        "NA-US-JFK-T6",
+        "NA-US-JFK-NTO"
       ],
       "note": "Review: is this a material development (new stage, award, value, date) or a republished item?"
     },
