@@ -1,6 +1,27 @@
 {
-  "generated": "2026-12-03T06:01:41",
+  "generated": "2026-12-04T14:10:52",
   "candidates": [
+    {
+      "title": "Pittsburgh International to display T rex cast in new terminal’s pre-security area",
+      "link": "https://www.passengerterminaltoday.com/news/displays-signage/pittsburgh-international-to-display-t-rex-cast-in-new-terminals-pre-security-area.html",
+      "published": "Fri, 04 Dec 2026 10:33:15 +0000",
+      "source": "Passenger Terminal Today",
+      "matched_projects": [
+        "NA-US-PIT-TMP"
+      ],
+      "note": "Review: is this a material development (new stage, award, value, date) or a republished item?"
+    },
+    {
+      "title": "JFK Terminal 6 welcomes first flights",
+      "link": "https://www.passengerterminaltoday.com/news/terminal/jfk-terminal-6-welcomes-first-flights.html",
+      "published": "Thu, 03 Dec 2026 12:58:42 +0000",
+      "source": "Passenger Terminal Today",
+      "matched_projects": [
+        "NA-US-JFK-T6",
+        "NA-US-JFK-NTO"
+      ],
+      "note": "Review: is this a material development (new stage, award, value, date) or a republished item?"
+    },
     {
       "title": "Milan Malpensa invests €100m in Terminal 1 expansion",
       "link": "https://www.passengerterminaltoday.com/news/construction-architecture/milan-malpensa-invests-e100m-in-terminal-1-expansion.html",
@@ -8,16 +29,6 @@
       "source": "Passenger Terminal Today",
       "matched_projects": [],
       "note": "Possible NEW project - not matched to any tracked record. Check scope and region before creating a record."
-    },
-    {
-      "title": "YouGov poll for Heathrow finds 68% of surveyed MPs back third runway",
-      "link": "https://www.passengerterminaltoday.com/news/airport/yougov-poll-for-heathrow-finds-68-of-surveyed-mps-back-third-runway.html",
-      "published": "Fri, 27 Nov 2026 09:00:32 +0000",
-      "source": "Passenger Terminal Today",
-      "matched_projects": [
-        "EU-GB-LHR-R3"
-      ],
-      "note": "Review: is this a material development (new stage, award, value, date) or a republished item?"
     },
     {
       "title": "The Changi experience: Inside one of aviation’s most recognised brands",
@@ -30,13 +41,23 @@
       "note": "Review: is this a material development (new stage, award, value, date) or a republished item?"
     },
     {
-      "title": "In-depth: YouGov poll finds 68 per cent of MPs back Heathrow third runway expansion",
-      "link": "https://www.internationalairportreview.com/in-depth-yougov-poll-finds-68-per-cent-of-mps-back-heathrow-third-runway-expansion/2137147.article",
+      "title": "From reactive handling to predictable flow: lessons from Aruba Airport’s ICS baggage system",
+      "link": "https://www.internationalairportreview.com/airport-operations-and-resilience/from-reactive-handling-to-predictable-flow-lessons-from-aruba-airports-ics-baggage-system/2135723.article",
       "published": "",
       "source": "International Airport Review (homepage)",
       "matched_projects": [
-        "EU-GB-LHR-R3",
-        "AU-WA-PER-MP26"
+        "AU-VIC-MEL-BAGS"
+      ],
+      "note": "Review: is this a material development (new stage, award, value, date) or a republished item?"
+    },
+    {
+      "title": "JFK Terminal 6 opens with fully self-service passenger journey on SITA common-use technology",
+      "link": "https://www.internationalairportreview.com/jfk-terminal-6-opens-with-fully-self-service-passenger-journey-on-sita-common-use-technology/2137168.article",
+      "published": "",
+      "source": "International Airport Review (homepage)",
+      "matched_projects": [
+        "NA-US-JFK-T6",
+        "NA-US-JFK-NTO"
       ],
       "note": "Review: is this a material development (new stage, award, value, date) or a republished item?"
     },
@@ -67,6 +88,16 @@
       "source": "International Airport Review (homepage)",
       "matched_projects": [
         "EU-DE-FRA-T3"
+      ],
+      "note": "Review: is this a material development (new stage, award, value, date) or a republished item?"
+    },
+    {
+      "title": "Strabag, NDI Group land road contracts worth $201m for Poland’s new airport",
+      "link": "https://www.globalconstructionreview.com/strabag-ndi-group-land-road-contracts-worth-201m-for-polands-new-airport/",
+      "published": "Fri, 04 Dec 2026 13:43:02 +0000",
+      "source": "Global Construction Review",
+      "matched_projects": [
+        "NA-US-DFW-TF"
       ],
       "note": "Review: is this a material development (new stage, award, value, date) or a republished item?"
     },
