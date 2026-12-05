@@ -1,5 +1,4 @@
 {
-  "generated": "2026-12-04T14:10:52",
   "candidates": [
     {
       "title": "Pittsburgh International to display T rex cast in new terminal’s pre-security area",
@@ -120,13 +119,23 @@
       "note": "Review: is this a material development (new stage, award, value, date) or a republished item?"
     },
     {
-      "title": "JFK Airport’s $4.2 billion Terminal 6 opens, bringing a new era of passenger experience, technology and design",
-      "link": "https://www.futuretravelexperience.com/2026/12/jfk-airports-4-2-billion-terminal-6-opens-bringing-a-new-era-of-passenger-experience-technology-and-design/",
-      "published": "Wed, 02 Dec 2026 09:34:48 +0000",
+      "title": "New Lufthansa Group flagship lounge at JFK Terminal 6 to bring upgraded level of premium hospitality",
+      "link": "https://www.futuretravelexperience.com/2026/12/new-lufthansa-group-flagship-lounge-at-jfk-terminal-6-to-bring-upgraded-level-of-premium-hospitality/",
+      "published": "Sat, 05 Dec 2026 13:00:26 +0000",
       "source": "Future Travel Experience",
       "matched_projects": [
         "NA-US-JFK-T6",
         "NA-US-JFK-NTO"
+      ],
+      "note": "Review: is this a material development (new stage, award, value, date) or a republished item?"
+    },
+    {
+      "title": "Frankfurt Airport launches chef-led culinary concept to elevate passenger experience",
+      "link": "https://www.futuretravelexperience.com/2026/12/frankfurt-airport-launches-chef-led-culinary-concept-to-elevate-passenger-experience/",
+      "published": "Sat, 05 Dec 2026 12:11:23 +0000",
+      "source": "Future Travel Experience",
+      "matched_projects": [
+        "EU-DE-FRA-T3"
       ],
       "note": "Review: is this a material development (new stage, award, value, date) or a republished item?"
     },
@@ -150,5 +159,6 @@
       ],
       "note": "Review: is this a material development (new stage, award, value, date) or a republished item?"
     }
-  ]
+  ],
+  "generated": "2026-12-05T15:00:24"
 }
