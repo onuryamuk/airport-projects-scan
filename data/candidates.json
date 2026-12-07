@@ -1,6 +1,16 @@
 {
-  "generated": "2026-12-06T15:00:18",
+  "generated": "2026-12-07T18:07:06",
   "candidates": [
+    {
+      "title": "Tampa International opens new biometric verification lanes",
+      "link": "https://www.passengerterminaltoday.com/news/biometrics/tampa-international-opens-new-biometric-verification-lanes.html",
+      "published": "Mon, 07 Dec 2026 16:22:15 +0000",
+      "source": "Passenger Terminal Today",
+      "matched_projects": [
+        "NA-US-TPA-AIRSIDED"
+      ],
+      "note": "Review: is this a material development (new stage, award, value, date) or a republished item?"
+    },
     {
       "title": "Pittsburgh International to display T rex cast in new terminal’s pre-security area",
       "link": "https://www.passengerterminaltoday.com/news/displays-signage/pittsburgh-international-to-display-t-rex-cast-in-new-terminals-pre-security-area.html",
@@ -47,17 +57,6 @@
       "source": "International Airport Review (homepage)",
       "matched_projects": [
         "AU-VIC-MEL-BAGS"
-      ],
-      "note": "Review: is this a material development (new stage, award, value, date) or a republished item?"
-    },
-    {
-      "title": "JFK Terminal 6 opens with fully self-service passenger journey on SITA common-use technology",
-      "link": "https://www.internationalairportreview.com/jfk-terminal-6-opens-with-fully-self-service-passenger-journey-on-sita-common-use-technology/2137168.article",
-      "published": "",
-      "source": "International Airport Review (homepage)",
-      "matched_projects": [
-        "NA-US-JFK-T6",
-        "NA-US-JFK-NTO"
       ],
       "note": "Review: is this a material development (new stage, award, value, date) or a republished item?"
     },
