@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07T18:07:06",
+  "generated": "2026-12-08T17:31:20",
   "candidates": [
     {
       "title": "Tampa International opens new biometric verification lanes",
@@ -33,14 +33,6 @@
       "note": "Review: is this a material development (new stage, award, value, date) or a republished item?"
     },
     {
-      "title": "Milan Malpensa invests €100m in Terminal 1 expansion",
-      "link": "https://www.passengerterminaltoday.com/news/construction-architecture/milan-malpensa-invests-e100m-in-terminal-1-expansion.html",
-      "published": "Tue, 01 Dec 2026 12:27:42 +0000",
-      "source": "Passenger Terminal Today",
-      "matched_projects": [],
-      "note": "Possible NEW project - not matched to any tracked record. Check scope and region before creating a record."
-    },
-    {
       "title": "The Changi experience: Inside one of aviation’s most recognised brands",
       "link": "https://www.internationalairportreview.com/the-changi-experience-inside-one-of-aviations-most-recognised-brands/1671478.article",
       "published": "",
@@ -51,12 +43,20 @@
       "note": "Review: is this a material development (new stage, award, value, date) or a republished item?"
     },
     {
-      "title": "From reactive handling to predictable flow: lessons from Aruba Airport’s ICS baggage system",
-      "link": "https://www.internationalairportreview.com/airport-operations-and-resilience/from-reactive-handling-to-predictable-flow-lessons-from-aruba-airports-ics-baggage-system/2135723.article",
+      "title": "Melbourne Airport opens two new taxiways, completing A$400 million expansion ahead of terminal works",
+      "link": "https://www.internationalairportreview.com/melbourne-airport-opens-two-new-taxiways-completing-a400-million-expansion-ahead-of-terminal-works/2137198.article",
+      "published": "",
+      "source": "International Airport Review (homepage)",
+      "matched_projects": [],
+      "note": "Possible NEW project - not matched to any tracked record. Check scope and region before creating a record."
+    },
+    {
+      "title": "Incheon Airport AI agent trial cuts weather warning response time by 65 per cent",
+      "link": "https://www.internationalairportreview.com/incheon-airport-ai-agent-trial-cuts-weather-warning-response-time-by-65-per-cent/2137199.article",
       "published": "",
       "source": "International Airport Review (homepage)",
       "matched_projects": [
-        "AU-VIC-MEL-BAGS"
+        "AU-WA-PER-MP26"
       ],
       "note": "Review: is this a material development (new stage, award, value, date) or a republished item?"
     },
@@ -126,16 +126,6 @@
       "matched_projects": [
         "NA-US-JFK-T6",
         "NA-US-JFK-NTO"
-      ],
-      "note": "Review: is this a material development (new stage, award, value, date) or a republished item?"
-    },
-    {
-      "title": "Frankfurt Airport launches chef-led culinary concept to elevate passenger experience",
-      "link": "https://www.futuretravelexperience.com/2026/12/frankfurt-airport-launches-chef-led-culinary-concept-to-elevate-passenger-experience/",
-      "published": "Sat, 05 Dec 2026 12:11:23 +0000",
-      "source": "Future Travel Experience",
-      "matched_projects": [
-        "EU-DE-FRA-T3"
       ],
       "note": "Review: is this a material development (new stage, award, value, date) or a republished item?"
     },
