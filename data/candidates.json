@@ -1,5 +1,4 @@
 {
-  "generated": "2026-12-09T19:49:23",
   "candidates": [
     {
       "title": "Tampa International opens new biometric verification lanes",
@@ -12,27 +11,6 @@
       "note": "Review: is this a material development (new stage, award, value, date) or a republished item?"
     },
     {
-      "title": "Pittsburgh International to display T rex cast in new terminal’s pre-security area",
-      "link": "https://www.passengerterminaltoday.com/news/displays-signage/pittsburgh-international-to-display-t-rex-cast-in-new-terminals-pre-security-area.html",
-      "published": "Fri, 04 Dec 2026 10:33:15 +0000",
-      "source": "Passenger Terminal Today",
-      "matched_projects": [
-        "NA-US-PIT-TMP"
-      ],
-      "note": "Review: is this a material development (new stage, award, value, date) or a republished item?"
-    },
-    {
-      "title": "JFK Terminal 6 welcomes first flights",
-      "link": "https://www.passengerterminaltoday.com/news/terminal/jfk-terminal-6-welcomes-first-flights.html",
-      "published": "Thu, 03 Dec 2026 12:58:42 +0000",
-      "source": "Passenger Terminal Today",
-      "matched_projects": [
-        "NA-US-JFK-T6",
-        "NA-US-JFK-NTO"
-      ],
-      "note": "Review: is this a material development (new stage, award, value, date) or a republished item?"
-    },
-    {
       "title": "The Changi experience: Inside one of aviation’s most recognised brands",
       "link": "https://www.internationalairportreview.com/the-changi-experience-inside-one-of-aviations-most-recognised-brands/1671478.article",
       "published": "",
@@ -41,14 +19,6 @@
         "AP-SG-SIN-T5"
       ],
       "note": "Review: is this a material development (new stage, award, value, date) or a republished item?"
-    },
-    {
-      "title": "Melbourne Airport opens two new taxiways, completing A$400 million expansion ahead of terminal works",
-      "link": "https://www.internationalairportreview.com/melbourne-airport-opens-two-new-taxiways-completing-a400-million-expansion-ahead-of-terminal-works/2137198.article",
-      "published": "",
-      "source": "International Airport Review (homepage)",
-      "matched_projects": [],
-      "note": "Possible NEW project - not matched to any tracked record. Check scope and region before creating a record."
     },
     {
       "title": "5 minutes with John Ackerman, CEO of Los Angeles International Airport",
@@ -139,5 +109,6 @@
       ],
       "note": "Review: is this a material development (new stage, award, value, date) or a republished item?"
     }
-  ]
+  ],
+  "generated": "2026-12-10T21:46:27"
 }

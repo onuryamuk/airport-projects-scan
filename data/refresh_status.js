@@ -1,5 +1,5 @@
 window.AMI_REFRESH = {
-  "last_scan": "2026-12-09T19:49:23+00:00",
+  "last_scan": "2026-12-10T21:46:27+00:00",
   "scan_mode": "Automated feed scan (Refresh-Feeds.ps1) - candidates require analyst review",
   "schedule": "Daily (GitHub Actions)",
   "feeds": [
@@ -116,7 +116,7 @@ window.AMI_REFRESH = {
       "error": "Response status code does not indicate success: 404 (Not Found)."
     }
   ],
-  "candidates_pending": 14,
+  "candidates_pending": 11,
   "new_signals_this_run": 0,
   "new_unmatched_this_run": 0,
   "projects_with_new_signals": [],
