@@ -1,12 +1,22 @@
 {
   "candidates": [
     {
-      "title": "Tampa International opens new biometric verification lanes",
-      "link": "https://www.passengerterminaltoday.com/news/biometrics/tampa-international-opens-new-biometric-verification-lanes.html",
-      "published": "Mon, 07 Dec 2026 16:22:15 +0000",
+      "title": "FEATURE: Google Public Sector and Chicago’s CTA AI initiative – improving passenger experience on the rail connections to O’Hare and Midway Airports",
+      "link": "https://www.passengerterminaltoday.com/features/feature-google-public-sector-and-chicagos-cta-ai-initiative-improving-passenger-experience-on-the-rail-connections-to-ohare-and-midway-airports.html",
+      "published": "Fri, 11 Dec 2026 16:39:21 +0000",
       "source": "Passenger Terminal Today",
       "matched_projects": [
-        "NA-US-TPA-AIRSIDED"
+        "NA-US-ORD-TAP"
+      ],
+      "note": "Review: is this a material development (new stage, award, value, date) or a republished item?"
+    },
+    {
+      "title": "Ferrero Rocher installs 10m Christmas tree in Frankfurt Airport’s Terminal 3",
+      "link": "https://www.passengerterminaltoday.com/news/retail/ferrero-rocher-installs-10-meter-christmas-tree-in-frankfurt-airports-terminal-3.html",
+      "published": "Fri, 11 Dec 2026 09:00:07 +0000",
+      "source": "Passenger Terminal Today",
+      "matched_projects": [
+        "EU-DE-FRA-T3"
       ],
       "note": "Review: is this a material development (new stage, award, value, date) or a republished item?"
     },
@@ -41,16 +51,6 @@
       "note": "Review: is this a material development (new stage, award, value, date) or a republished item?"
     },
     {
-      "title": "AI in Action: Enhancing Ground Operations at Frankfurt Airport",
-      "link": "https://www.internationalairportreview.com/main-navigation/ai-in-action-enhancing-ground-operations-at-frankfurt-airport/529426.article",
-      "published": "",
-      "source": "International Airport Review (homepage)",
-      "matched_projects": [
-        "EU-DE-FRA-T3"
-      ],
-      "note": "Review: is this a material development (new stage, award, value, date) or a republished item?"
-    },
-    {
       "title": "Strabag, NDI Group land road contracts worth $201m for Poland’s new airport",
       "link": "https://www.globalconstructionreview.com/strabag-ndi-group-land-road-contracts-worth-201m-for-polands-new-airport/",
       "published": "Fri, 04 Dec 2026 13:43:02 +0000",
@@ -79,9 +79,9 @@
       "note": "Review: is this a material development (new stage, award, value, date) or a republished item?"
     },
     {
-      "title": "New Lufthansa Group flagship lounge at JFK Terminal 6 to bring upgraded level of premium hospitality",
-      "link": "https://www.futuretravelexperience.com/2026/12/new-lufthansa-group-flagship-lounge-at-jfk-terminal-6-to-bring-upgraded-level-of-premium-hospitality/",
-      "published": "Sat, 05 Dec 2026 13:00:26 +0000",
+      "title": "Cathay Pacific to bring signature lounge experience to New York’s brand-new JFK Terminal 6",
+      "link": "https://www.futuretravelexperience.com/2026/12/cathay-pacific-to-bring-signature-lounge-experience-to-new-yorks-brand-new-jfk-terminal-6/",
+      "published": "Fri, 11 Dec 2026 08:56:46 +0000",
       "source": "Future Travel Experience",
       "matched_projects": [
         "NA-US-JFK-T6",
@@ -110,5 +110,5 @@
       "note": "Review: is this a material development (new stage, award, value, date) or a republished item?"
     }
   ],
-  "generated": "2026-12-10T21:46:27"
+  "generated": "2026-12-11T22:43:58"
 }
