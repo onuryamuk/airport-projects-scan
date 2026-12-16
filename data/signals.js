@@ -1,189 +1,46 @@
 window.AMI_SIGNALS = {
-  "generated": "2026-12-16T01:48:36+00:00",
+  "generated": "2026-12-16T16:35:23+00:00",
   "dismissed": [
     "https://mediacentre.heathrow.com/pressrelease/detail/26018"
   ],
   "projects": {
-    "EU-IE-DUB-INFRA": [
+    "EU-CZ-PRG-T12": [
       {
-        "title": "Dublin Airport opens new Fast Track security facilities in Terminal 1 and Terminal 2",
-        "link": "https://www.internationalairportreview.com/dublin-airport-opens-new-fast-track-security-facilities-in-terminal-1-and-terminal-2/2136650.article",
+        "title": "Prague Airport introduces passenger care and multilingual measures to speed up non-Schengen border checks",
+        "link": "https://www.internationalairportreview.com/prague-airport-introduces-passenger-care-and-multilingual-measures-to-speed-up-non-schengen-border-checks/2136662.article",
         "published": "",
         "source": "International Airport Review (homepage)",
-        "first_seen": "2026-10-05"
-      }
-    ],
-    "NA-US-DFW-TF": [
-      {
-        "title": "IAG, DFW, All Nippon Airways, MUC, Turkish Airlines and Japan Airport Terminal among winners in FTE Global Pioneer Awards 2026",
-        "link": "https://www.futuretravelexperience.com/2026/09/iag-dfw-all-nippon-airways-muc-turkish-airlines-and-japan-airport-terminal-among-winners-in-fte-global-pioneer-awards-2026/",
-        "published": "Wed, 09 Sep 2026 03:56:40 +0000",
-        "source": "Future Travel Experience",
-        "first_seen": "2026-09-12"
+        "first_seen": "2026-10-06"
       },
       {
-        "title": "DFW adds more than a dozen new dining and retail concessions",
-        "link": "https://www.passengerterminaltoday.com/news/retail/dfw-adds-more-than-a-dozen-new-dining-and-retail-concessions.html",
-        "published": "Fri, 18 Sep 2026 12:53:43 +0000",
+        "title": "Prague implements additional measures to help non-Schengen border checks",
+        "link": "https://www.passengerterminaltoday.com/news/check-in/prague-implements-additional-measures-to-help-non-schengen-border-checks.html",
+        "published": "Thu, 15 Oct 2026 15:14:01 +0000",
         "source": "Passenger Terminal Today",
-        "first_seen": "2026-09-19"
-      },
-      {
-        "title": "DFW expands premium airport experience with new lounges and enhanced services",
-        "link": "https://www.futuretravelexperience.com/2026/09/dfw-expands-premium-airport-experience-with-new-lounges-and-enhanced-services/",
-        "published": "Sat, 19 Sep 2026 18:43:12 +0000",
-        "source": "Future Travel Experience",
-        "first_seen": "2026-09-20"
-      },
-      {
-        "title": "DFW Airport opens 90,000 sq ft central receiving and distribution centre for terminal deliveries",
-        "link": "https://www.internationalairportreview.com/dfw-airport-opens-90000-sq-ft-central-receiving-and-distribution-centre-for-terminal-deliveries/2136628.article",
-        "published": "",
-        "source": "International Airport Review (homepage)",
-        "first_seen": "2026-10-01"
-      },
-      {
-        "title": "DFW opens logistics facility to support expanded dining, shopping and lounge options",
-        "link": "https://www.passengerterminaltoday.com/news/food-beverage/dfw-opens-logistics-facility-to-support-expanded-dining-shopping-and-lounge-options.html",
-        "published": "Thu, 01 Oct 2026 15:32:57 +0000",
-        "source": "Passenger Terminal Today",
-        "first_seen": "2026-10-02"
-      },
-      {
-        "title": "Bahrain awards Golden Licenses to four projects worth USD 3.89 billion, including aviation MRO ventures",
-        "link": "https://www.internationalairportreview.com/bahrain-awards-golden-licenses-to-four-projects-worth-usd-389-billion-including-aviation-mro-ventures/2136901.article",
-        "published": "",
-        "source": "International Airport Review (homepage)",
-        "first_seen": "2026-11-02"
-      },
-      {
-        "title": "VIDEO: DFW installs six prefabricated modules for Terminal F Skylink station",
-        "link": "https://www.passengerterminaltoday.com/news/construction-architecture/video-dfw-installs-six-prefabricated-modules-for-terminal-f-skylink-station.html",
-        "published": "Thu, 05 Nov 2026 11:44:30 +0000",
-        "source": "Passenger Terminal Today",
-        "first_seen": "2026-11-05"
-      },
-      {
-        "title": "Dallas Fort Worth Airport ranked fastest large-hub airport for public Wi-Fi in U.S. study",
-        "link": "https://www.internationalairportreview.com/dallas-fort-worth-airport-ranked-fastest-large-hub-airport-for-public-wi-fi-in-us-study/2137082.article",
-        "published": "",
-        "source": "International Airport Review (homepage)",
-        "first_seen": "2026-11-25"
-      },
-      {
-        "title": "Strabag, NDI Group land road contracts worth $201m for Poland’s new airport",
-        "link": "https://www.globalconstructionreview.com/strabag-ndi-group-land-road-contracts-worth-201m-for-polands-new-airport/",
-        "published": "Fri, 04 Dec 2026 13:43:02 +0000",
-        "source": "Global Construction Review",
-        "first_seen": "2026-12-04"
+        "first_seen": "2026-10-21"
       }
     ],
-    "AP-TH-BKK-EAST": [
+    "NA-US-TPA-AIRSIDED": [
       {
-        "title": "Bangkok Suvarnabhumi Airport welcomes new Plaza Premium dual-lounge concept",
-        "link": "https://www.futuretravelexperience.com/2026/09/bangkok-suvarnabhumi-airport-welcomes-new-plaza-premium-dual-lounge-concept/",
-        "published": "Sat, 19 Sep 2026 18:23:30 +0000",
-        "source": "Future Travel Experience",
-        "first_seen": "2026-09-20"
-      },
-      {
-        "title": "U-Tapao airport opens round the clock to receive diverted flightsSeptember 28, 2026The navy is keeping the airport available until Sunday (October 4, 2026) for flights unable to land at Suvarnabhumi or Don Mueang because of adverse weather.",
-        "link": "https://www.nationthailand.com/business/economy/40071616",
-        "published": "",
-        "source": "The Nation Thailand - business",
-        "first_seen": "2026-09-28"
-      },
-      {
-        "title": "Plaza Premium Group opens two lounges at Bangkok Suvarnabhumi Airport",
-        "link": "https://www.passengerterminaltoday.com/news/lounge/plaza-premium-group-opens-two-lounges-at-bangkok-suvarnabhumi-airport.html",
-        "published": "Wed, 30 Sep 2026 10:00:03 +0000",
-        "source": "Passenger Terminal Today",
-        "first_seen": "2026-09-30"
-      }
-    ],
-    "AP-TH-DMK-P3": [
-      {
-        "title": "U-Tapao airport opens round the clock to receive diverted flightsSeptember 28, 2026The navy is keeping the airport available until Sunday (October 4, 2026) for flights unable to land at Suvarnabhumi or Don Mueang because of adverse weather.",
-        "link": "https://www.nationthailand.com/business/economy/40071616",
-        "published": "",
-        "source": "The Nation Thailand - business",
-        "first_seen": "2026-09-28"
-      }
-    ],
-    "ME-QA-DOH-PHB": [
-      {
-        "title": "Hamad International Airport launches complimentary wellness studio for transit passengers",
-        "link": "https://www.internationalairportreview.com/hamad-international-airport-launches-complimentary-wellness-studio-for-transit-passengers/2136457.article",
-        "published": "",
-        "source": "International Airport Review (homepage)",
-        "first_seen": "2026-09-14"
-      },
-      {
-        "title": "Airport Dimensions opens third Sleepover space at Hamad International Airport",
-        "link": "https://www.passengerterminaltoday.com/news/lounge/airport-dimensions-opens-third-sleepover-space-at-hamad-international-airport.html",
-        "published": "Wed, 16 Sep 2026 09:40:27 +0000",
-        "source": "Passenger Terminal Today",
-        "first_seen": "2026-09-16"
-      },
-      {
-        "title": "Hamad International Airport launches Travel Recovery Studio to enhance passenger wellbeing",
-        "link": "https://www.futuretravelexperience.com/2026/09/hamad-international-airport-launches-travel-recovery-studio-to-enhance-passenger-wellbeing/",
-        "published": "Tue, 15 Sep 2026 14:06:01 +0000",
-        "source": "Future Travel Experience",
-        "first_seen": "2026-09-16"
-      }
-    ],
-    "AP-IN-NMP2-OMDA": [
-      {
-        "title": "Fraport Group’s global airport portfolio prove value in year to date",
-        "link": "https://airport-world.com/fraport-group-hails-robust-performance-in-year-to-date/?utm_source=rss&utm_medium=rss&utm_campaign=fraport-group-hails-robust-performance-in-year-to-date",
-        "published": "Wed, 04 Nov 2026 12:07:00 +0000",
-        "source": "Airport World",
-        "first_seen": "2026-11-04"
-      }
-    ],
-    "NA-US-IAH-TB": [
-      {
-        "title": "Enhancing the passenger experience at Houston’s Bush Intercontinental Airport",
-        "link": "https://airport-world.com/new-facilities-to-enhance-passenger-experience-at-houstons-bush-intercontinental-airport/?utm_source=rss&utm_medium=rss&utm_campaign=new-facilities-to-enhance-passenger-experience-at-houstons-bush-intercontinental-airport",
-        "published": "Fri, 11 Sep 2026 10:00:32 +0000",
-        "source": "Airport World",
-        "first_seen": "2026-09-11"
-      },
-      {
-        "title": "Sneak preview of United’s new Terminal B North Concourse at IAH",
-        "link": "https://airport-world.com/sneak-preview-of-uniteds-new-terminal-b-north-concourse-at-iah/?utm_source=rss&utm_medium=rss&utm_campaign=sneak-preview-of-uniteds-new-terminal-b-north-concourse-at-iah",
-        "published": "Wed, 21 Oct 2026 17:32:16 +0000",
-        "source": "Airport World",
-        "first_seen": "2026-10-22"
-      },
-      {
-        "title": "United opens new concourse at George Bush Intercontinental Airport with enhanced passenger amenities",
-        "link": "https://www.futuretravelexperience.com/2026/10/united-opens-new-concourse-at-george-bush-intercontinental-airport-with-enhanced-passenger-amenities/",
-        "published": "Wed, 28 Oct 2026 19:17:30 +0000",
+        "title": "Part 2 – Unlocking the potential of Physical AI: Fraport, MWAA, ADR, MUC, Fraunhofer IML, ZRH and TPA on autonomous operations, smarter airports and the path to scale",
+        "link": "https://www.futuretravelexperience.com/2026/10/part-2-unlocking-the-potential-of-physical-ai-fraport-mwaa-adr-muc-fraunhofer-iml-zrh-and-tpa-on-autonomous-operations-smarter-airports-and-the-path-to-scale/",
+        "published": "Wed, 28 Oct 2026 19:42:35 +0000",
         "source": "Future Travel Experience",
         "first_seen": "2026-10-29"
       },
       {
-        "title": "Concourse E unveiled at Washington Dulles International Airport",
-        "link": "https://airport-world.com/concourse-e-unveiled-at-washington-dulles-international-airport/?utm_source=rss&utm_medium=rss&utm_campaign=concourse-e-unveiled-at-washington-dulles-international-airport",
-        "published": "Mon, 09 Nov 2026 19:54:35 +0000",
-        "source": "Airport World",
-        "first_seen": "2026-11-10"
-      },
-      {
-        "title": "United Airlines add 14 gates at Washington Dulles International as Concourse E opens",
-        "link": "https://www.passengerterminaltoday.com/news/construction-architecture/united-airlines-add-14-gates-at-washington-dulles-international-as-concourse-e-opens.html",
-        "published": "Thu, 12 Nov 2026 14:30:19 +0000",
-        "source": "Passenger Terminal Today",
-        "first_seen": "2026-11-13"
-      },
-      {
-        "title": "United Airlines and MWAA unveil new concourse at Washington Dulles International Airport",
-        "link": "https://www.futuretravelexperience.com/2026/11/united-airlines-and-mwaa-unveil-new-concourse-at-washington-dulles-international-airport/",
-        "published": "Thu, 26 Nov 2026 11:51:17 +0000",
+        "title": "Tampa International Airport introduces dedicated CLEAR+ Lanes and automated eGates",
+        "link": "https://www.futuretravelexperience.com/2026/11/tampa-international-airport-introduces-dedicated-clear-lanes-and-automated-egates/",
+        "published": "Sun, 29 Nov 2026 07:56:31 +0000",
         "source": "Future Travel Experience",
-        "first_seen": "2026-11-26"
+        "first_seen": "2026-11-29"
+      },
+      {
+        "title": "Tampa International opens new biometric verification lanes",
+        "link": "https://www.passengerterminaltoday.com/news/biometrics/tampa-international-opens-new-biometric-verification-lanes.html",
+        "published": "Mon, 07 Dec 2026 16:22:15 +0000",
+        "source": "Passenger Terminal Today",
+        "first_seen": "2026-12-07"
       }
     ],
     "NA-CA-YYZ-LIFT": [
@@ -209,274 +66,27 @@ window.AMI_SIGNALS = {
         "first_seen": "2026-11-29"
       }
     ],
-    "EU-DK-CPH-T3": [
+    "AP-TH-BKK-EAST": [
       {
-        "title": "Capturing pollution from aircraft emissions at Copenhagen Airport",
-        "link": "https://airport-world.com/capturing-pollution-from-aircraft-emissions-at-copenhagen-airport/?utm_source=rss&utm_medium=rss&utm_campaign=capturing-pollution-from-aircraft-emissions-at-copenhagen-airport",
-        "published": "Fri, 25 Sep 2026 15:57:46 +0000",
-        "source": "Airport World",
-        "first_seen": "2026-09-26"
-      },
-      {
-        "title": "SAS reveals new Copenhagen Airport lounge focused on premium CX and smarter space management",
-        "link": "https://www.futuretravelexperience.com/2026/10/sas-reveals-new-copenhagen-airport-lounge-focused-on-premium-cx-and-smarter-space-management/",
-        "published": "Sun, 04 Oct 2026 13:29:30 +0000",
+        "title": "Bangkok Suvarnabhumi Airport welcomes new Plaza Premium dual-lounge concept",
+        "link": "https://www.futuretravelexperience.com/2026/09/bangkok-suvarnabhumi-airport-welcomes-new-plaza-premium-dual-lounge-concept/",
+        "published": "Sat, 19 Sep 2026 18:23:30 +0000",
         "source": "Future Travel Experience",
-        "first_seen": "2026-10-05"
+        "first_seen": "2026-09-20"
       },
       {
-        "title": "Busy October of traffic growth for Copenhagen Airport",
-        "link": "https://airport-world.com/busy-october-of-traffic-growth-for-copenhagen-airport/?utm_source=rss&utm_medium=rss&utm_campaign=busy-october-of-traffic-growth-for-copenhagen-airport",
-        "published": "Tue, 03 Nov 2026 08:15:21 +0000",
-        "source": "Airport World",
-        "first_seen": "2026-11-03"
-      }
-    ],
-    "NA-US-AUS-JOURNEY": [
-      {
-        "title": "Austin-Bergstrom advances Journey With AUS expansion with Concourse M ground-breaking",
-        "link": "https://www.futuretravelexperience.com/2026/10/austin-bergstrom-advances-journey-with-aus-expansion-with-concourse-m-ground-breaking/",
-        "published": "Sun, 18 Oct 2026 13:00:11 +0000",
-        "source": "Future Travel Experience",
-        "first_seen": "2026-10-19"
-      }
-    ],
-    "AU-WA-PER-MP26": [
-      {
-        "title": "Bristol Airport solar arrays generate record renewable energy, up 20 per cent on 2025 levels",
-        "link": "https://www.internationalairportreview.com/bristol-airport-solar-arrays-generate-record-renewable-energy-up-20-per-cent-on-2025-levels/2136727.article",
+        "title": "U-Tapao airport opens round the clock to receive diverted flightsSeptember 28, 2026The navy is keeping the airport available until Sunday (October 4, 2026) for flights unable to land at Suvarnabhumi or Don Mueang because of adverse weather.",
+        "link": "https://www.nationthailand.com/business/economy/40071616",
         "published": "",
-        "source": "International Airport Review (homepage)",
-        "first_seen": "2026-10-13"
+        "source": "The Nation Thailand - business",
+        "first_seen": "2026-09-28"
       },
       {
-        "title": "Perth Airport celebrates 30-year partnership with Delaware North",
-        "link": "https://airport-world.com/perth-airport-celebrates-30-year-partnership-with-delaware-north/?utm_source=rss&utm_medium=rss&utm_campaign=perth-airport-celebrates-30-year-partnership-with-delaware-north",
-        "published": "Fri, 16 Oct 2026 11:34:28 +0000",
-        "source": "Airport World",
-        "first_seen": "2026-10-17"
-      },
-      {
-        "title": "Delaware North’s Perth Airport workforce grows from 30 to more than 320 in 30 years",
-        "link": "https://www.passengerterminaltoday.com/news/food-beverage/delaware-norths-perth-airport-workforce-grows-from-30-to-more-than-320-in-30-years.html",
-        "published": "Mon, 19 Oct 2026 15:57:57 +0000",
+        "title": "Plaza Premium Group opens two lounges at Bangkok Suvarnabhumi Airport",
+        "link": "https://www.passengerterminaltoday.com/news/lounge/plaza-premium-group-opens-two-lounges-at-bangkok-suvarnabhumi-airport.html",
+        "published": "Wed, 30 Sep 2026 10:00:03 +0000",
         "source": "Passenger Terminal Today",
-        "first_seen": "2026-10-21"
-      },
-      {
-        "title": "Perth Airport seeks hospitality and entertainment operators for new Runway Entertainment Precinct",
-        "link": "https://www.passengerterminaltoday.com/news/retail/perth-airport-seeks-hospitality-and-entertainment-operators-for-new-runway-entertainment-precinct.html",
-        "published": "Thu, 22 Oct 2026 10:49:25 +0000",
-        "source": "Passenger Terminal Today",
-        "first_seen": "2026-10-22"
-      },
-      {
-        "title": "Skyfields invites hospitality and entertainment operators to help shape 3.12-hectare precinct at Perth Airport",
-        "link": "https://www.internationalairportreview.com/skyfields-invites-hospitality-and-entertainment-operators-to-help-shape-312-hectare-precinct-at-perth-airport/2136803.article",
-        "published": "",
-        "source": "International Airport Review (homepage)",
-        "first_seen": "2026-10-22"
-      },
-      {
-        "title": "Perth Airport reveals concept designs for new terminal with 22 contact gates and automated processing",
-        "link": "https://www.internationalairportreview.com/perth-airport-reveals-concept-designs-for-new-terminal-with-22-contact-gates-and-automated-processing/2136837.article",
-        "published": "",
-        "source": "International Airport Review (homepage)",
-        "first_seen": "2026-10-26"
-      },
-      {
-        "title": "Perth Airport reveals updated designs for new terminal",
-        "link": "https://airport-world.com/perth-airport-reveals-new-concept-designs-for-new-terminal/?utm_source=rss&utm_medium=rss&utm_campaign=perth-airport-reveals-new-concept-designs-for-new-terminal",
-        "published": "Mon, 26 Oct 2026 09:54:13 +0000",
-        "source": "Airport World",
-        "first_seen": "2026-10-26"
-      },
-      {
-        "title": "Perth Airport releases concept designs for new terminal",
-        "link": "https://www.passengerterminaltoday.com/news/terminal/perth-airport-releases-concept-designs-for-new-terminal.html",
-        "published": "Mon, 26 Oct 2026 12:57:48 +0000",
-        "source": "Passenger Terminal Today",
-        "first_seen": "2026-10-27"
-      },
-      {
-        "title": "Perth Airport unveils New Terminal designs focused on passenger experience and efficiency",
-        "link": "https://www.futuretravelexperience.com/2026/10/perth-airport-unveils-new-terminal-designs-focused-on-passenger-experience-and-efficiency/",
-        "published": "Wed, 28 Oct 2026 17:34:26 +0000",
-        "source": "Future Travel Experience",
-        "first_seen": "2026-10-29"
-      },
-      {
-        "title": "Perth Airport to move all Terminal 1 pickup and drop-off to new P1 hub",
-        "link": "https://www.passengerterminaltoday.com/news/operations-news/perth-airport-to-move-all-terminal-1-pickup-and-drop-off-to-new-p1-hub.html",
-        "published": "Mon, 02 Nov 2026 11:25:46 +0000",
-        "source": "Passenger Terminal Today",
-        "first_seen": "2026-11-02"
-      },
-      {
-        "title": "Major changes to Terminal 1 access at Perth Airport",
-        "link": "https://airport-world.com/major-changes-to-terminal-1-access-at-perth-airport/?utm_source=rss&utm_medium=rss&utm_campaign=major-changes-to-terminal-1-access-at-perth-airport",
-        "published": "Mon, 02 Nov 2026 08:26:34 +0000",
-        "source": "Airport World",
-        "first_seen": "2026-11-02"
-      },
-      {
-        "title": "Sydney Airport and Plaza Premium Group to open new pay-per-use domestic lounge",
-        "link": "https://www.futuretravelexperience.com/2026/11/sydney-airport-and-plaza-premium-group-to-open-new-pay-per-use-domestic-lounge/",
-        "published": "Sun, 08 Nov 2026 15:22:07 +0000",
-        "source": "Future Travel Experience",
-        "first_seen": "2026-11-09"
-      },
-      {
-        "title": "Perth Airport set to open new P1 transportation hub",
-        "link": "https://www.passengerterminaltoday.com/news/parking/perth-airport-set-to-open-new-p1-transportation-hub.html",
-        "published": "Tue, 17 Nov 2026 11:31:11 +0000",
-        "source": "Passenger Terminal Today",
-        "first_seen": "2026-11-17"
-      },
-      {
-        "title": "European airport passenger traffic rises 3.2 per cent in September as winter capacity growth slows",
-        "link": "https://www.internationalairportreview.com/european-airport-passenger-traffic-rises-32-per-cent-in-september-as-winter-capacity-growth-slows/2137035.article",
-        "published": "",
-        "source": "International Airport Review (homepage)",
-        "first_seen": "2026-11-19"
-      },
-      {
-        "title": "In-depth: YouGov poll finds 68 per cent of MPs back Heathrow third runway expansion",
-        "link": "https://www.internationalairportreview.com/in-depth-yougov-poll-finds-68-per-cent-of-mps-back-heathrow-third-runway-expansion/2137147.article",
-        "published": "",
-        "source": "International Airport Review (homepage)",
-        "first_seen": "2026-12-02"
-      },
-      {
-        "title": "Incheon Airport AI agent trial cuts weather warning response time by 65 per cent",
-        "link": "https://www.internationalairportreview.com/incheon-airport-ai-agent-trial-cuts-weather-warning-response-time-by-65-per-cent/2137199.article",
-        "published": "",
-        "source": "International Airport Review (homepage)",
-        "first_seen": "2026-12-08"
-      }
-    ],
-    "ME-JO-AMM-EXP": [
-      {
-        "title": "Queen Alia International seeks new concessions for expansion",
-        "link": "https://www.passengerterminaltoday.com/news/food-beverage/queen-alia-international-seeks-new-concessions-for-expansion.html",
-        "published": "Wed, 09 Sep 2026 14:11:56 +0000",
-        "source": "Passenger Terminal Today",
-        "first_seen": "2026-09-11"
-      }
-    ],
-    "NA-MX-MTY-OMA": [
-      {
-        "title": "Monterrey Airport prepares to open new domestic baggage claim hall with flight-level bag tracking",
-        "link": "https://www.internationalairportreview.com/monterrey-airport-prepares-to-open-new-domestic-baggage-claim-hall-with-flight-level-bag-tracking/2136862.article",
-        "published": "",
-        "source": "International Airport Review (homepage)",
-        "first_seen": "2026-10-28"
-      },
-      {
-        "title": "OMA to open five-carousel baggage claim hall at Monterrey International",
-        "link": "https://www.passengerterminaltoday.com/news/baggage/oma-to-open-five-carousel-baggage-claim-hall-at-monterrey-international.html",
-        "published": "Mon, 02 Nov 2026 09:09:31 +0000",
-        "source": "Passenger Terminal Today",
-        "first_seen": "2026-11-02"
-      }
-    ],
-    "EU-IT-FCO-DEVPLAN": [
-      {
-        "title": "Electric bus fleet expanded by dnata at Rome Fiumicino",
-        "link": "https://airport-world.com/electric-bus-fleet-expanded-by-dnata-at-rome-fiumicino/?utm_source=rss&utm_medium=rss&utm_campaign=electric-bus-fleet-expanded-by-dnata-at-rome-fiumicino",
-        "published": "Fri, 30 Oct 2026 10:11:08 +0000",
-        "source": "Airport World",
-        "first_seen": "2026-10-30"
-      }
-    ],
-    "AP-SG-SIN-T5": [
-      {
-        "title": "DHL to open healthcare logistics center at Changi Airport",
-        "link": "https://www.passengerterminaltoday.com/news/operations-news/dhl-to-open-healthcare-logistics-center-at-changi-airport.html",
-        "published": "Mon, 07 Sep 2026 13:37:35 +0000",
-        "source": "Passenger Terminal Today",
-        "first_seen": "2026-09-11"
-      },
-      {
-        "title": "The Changi experience: Inside one of aviation’s most recognised brands",
-        "link": "https://www.internationalairportreview.com/the-changi-experience-inside-one-of-aviations-most-recognised-brands/1671478.article",
-        "published": "",
-        "source": "International Airport Review (homepage)",
-        "first_seen": "2026-09-11"
-      },
-      {
-        "title": "New airport pavement initiative launched by CAG subsidiary",
-        "link": "https://airport-world.com/new-airport-pavement-initiative-launched-by-cag-subsidiary/?utm_source=rss&utm_medium=rss&utm_campaign=new-airport-pavement-initiative-launched-by-cag-subsidiary",
-        "published": "Thu, 15 Oct 2026 10:13:57 +0000",
-        "source": "Airport World",
-        "first_seen": "2026-10-16"
-      },
-      {
-        "title": "Passenger and cargo demand remain resilient at Singapore Changi",
-        "link": "https://airport-world.com/passenger-and-cargo-demand-remain-resilient-at-singapore-changi/?utm_source=rss&utm_medium=rss&utm_campaign=passenger-and-cargo-demand-remain-resilient-at-singapore-changi",
-        "published": "Mon, 19 Oct 2026 07:59:01 +0000",
-        "source": "Airport World",
-        "first_seen": "2026-10-19"
-      },
-      {
-        "title": "Changi Airports International unveils innovation-focused Airport Pavement Centre of Excellence",
-        "link": "https://www.futuretravelexperience.com/2026/10/changi-airports-international-unveils-innovation-focused-airport-pavement-centre-of-excellence/",
-        "published": "Sun, 18 Oct 2026 13:23:36 +0000",
-        "source": "Future Travel Experience",
-        "first_seen": "2026-10-19"
-      },
-      {
-        "title": "Changi Airports sets up APEX to tackle airport pavement challenges from heavier aircraft and weather",
-        "link": "https://www.passengerterminaltoday.com/news/sustainability/changi-airports-sets-up-apex-to-tackle-airport-pavement-challenges-from-heavier-aircraft-and-weather.html",
-        "published": "Fri, 16 Oct 2026 12:09:33 +0000",
-        "source": "Passenger Terminal Today",
-        "first_seen": "2026-10-21"
-      },
-      {
-        "title": "Changi Airport brings Pokémon gaming, interactive displays and exclusive merchandise to travellers",
-        "link": "https://www.futuretravelexperience.com/2026/11/changi-airport-brings-pokemon-gaming-interactive-displays-and-exclusive-merchandise-to-travellers/",
-        "published": "Sun, 08 Nov 2026 15:51:00 +0000",
-        "source": "Future Travel Experience",
-        "first_seen": "2026-11-09"
-      },
-      {
-        "title": "ANA, Changi Airport Group, Singapore Airlines, Japan Airport Terminal, Cathay Pacific and AAHK recognised in FTE APAC Pioneer Awards 2026",
-        "link": "https://www.futuretravelexperience.com/2026/11/ana-changi-airport-group-singapore-airlines-japan-airport-terminal-cathay-pacific-and-aahk-recognised-in-fte-apac-pioneer-awards-2026/",
-        "published": "Wed, 18 Nov 2026 14:02:56 +0000",
-        "source": "Future Travel Experience",
-        "first_seen": "2026-11-18"
-      },
-      {
-        "title": "Western Sydney International to open premium lounge as Singapore Airlines launches service",
-        "link": "https://www.passengerterminaltoday.com/news/lounge/western-sydney-international-to-open-premium-lounge-as-singapore-airlines-launches-service.html",
-        "published": "Thu, 19 Nov 2026 14:17:32 +0000",
-        "source": "Passenger Terminal Today",
-        "first_seen": "2026-11-19"
-      }
-    ],
-    "ME-AE-DWC-EXP": [
-      {
-        "title": "Dubai Metro to extend to Al Maktoum International Airport City by 2031",
-        "link": "https://www.constructionweekonline.com/projects-tenders/dubai-metro-to-extend-to-al-maktoum-international-airport-city-by-2031",
-        "published": "Tue, 10 Nov 2026 12:02:55 +0000",
-        "source": "Construction Week Online",
-        "first_seen": "2026-11-20"
-      },
-      {
-        "title": "Dubai awards AED 56.5bn in contracts for Al Maktoum International Airport",
-        "link": "https://www.constructionweekonline.com/people/appointments/dubai-awards-aed-56-5bn-in-contracts-for-al-maktoum-international-airport",
-        "published": "Thu, 26 Nov 2026 09:29:21 +0000",
-        "source": "Construction Week Online",
-        "first_seen": "2026-11-30"
-      }
-    ],
-    "EU-GR-ATH-EXP": [
-      {
-        "title": "FEATURE: Athens International Airport on conversational AI and customer experience",
-        "link": "https://www.passengerterminaltoday.com/news/it-software/feature-athens-international-airport-on-conversational-ai-and-customer-experience.html",
-        "published": "Sat, 24 Oct 2026 15:10:55 +0000",
-        "source": "Passenger Terminal Today",
-        "first_seen": "2026-10-25"
+        "first_seen": "2026-09-30"
       }
     ],
     "EU-DE-FRA-T3": [
@@ -623,43 +233,105 @@ window.AMI_SIGNALS = {
         "first_seen": "2026-12-11"
       }
     ],
-    "NA-US-SNSA-IVANPAH": [
+    "AU-VIC-MEL-BAGS": [
       {
-        "title": "Lighting upgrade at MEM delivering substantial energy savings",
-        "link": "https://airport-world.com/lighting-upgrade-at-mem-delivering-substantial-energy-savings/?utm_source=rss&utm_medium=rss&utm_campaign=lighting-upgrade-at-mem-delivering-substantial-energy-savings",
-        "published": "Thu, 22 Oct 2026 09:53:33 +0000",
-        "source": "Airport World",
-        "first_seen": "2026-10-22"
-      },
-      {
-        "title": "Detroit Metro to open North Cell Phone Lot ahead of holiday travel season",
-        "link": "https://airport-world.com/detroit-metro-to-open-north-cell-phone-lot-ahead-of-holiday-travel-season/?utm_source=rss&utm_medium=rss&utm_campaign=detroit-metro-to-open-north-cell-phone-lot-ahead-of-holiday-travel-season",
-        "published": "Tue, 10 Nov 2026 09:03:00 +0000",
-        "source": "Airport World",
-        "first_seen": "2026-11-10"
+        "title": "From reactive handling to predictable flow: lessons from Aruba Airport’s ICS baggage system",
+        "link": "https://www.internationalairportreview.com/airport-operations-and-resilience/from-reactive-handling-to-predictable-flow-lessons-from-aruba-airports-ics-baggage-system/2135723.article",
+        "published": "",
+        "source": "International Airport Review (homepage)",
+        "first_seen": "2026-12-04"
       }
     ],
-    "NA-US-ORD-TAP": [
+    "ME-SA-JED-KAIA": [
       {
-        "title": "World’s busiest airports revealed in latest global rankings",
-        "link": "https://aci.aero/2026/04/14/worlds-busiest-airports-revealed-in-latest-global-rankings/",
-        "published": "Tue, 14 Apr 2026 11:35:28 +0000",
-        "source": "ACI World",
-        "first_seen": "2026-09-12"
-      },
-      {
-        "title": "Chicago O’Hare breaks ground on $917 million Concourse E project to add 24 gates and expand capacity",
-        "link": "https://www.futuretravelexperience.com/2026/11/chicago-ohare-breaks-ground-on-917-million-concourse-e-project-to-add-24-gates-and-expand-capacity/",
-        "published": "Thu, 26 Nov 2026 11:45:36 +0000",
-        "source": "Future Travel Experience",
-        "first_seen": "2026-11-26"
-      },
-      {
-        "title": "FEATURE: Google Public Sector and Chicago’s CTA AI initiative – improving passenger experience on the rail connections to O’Hare and Midway Airports",
-        "link": "https://www.passengerterminaltoday.com/features/feature-google-public-sector-and-chicagos-cta-ai-initiative-improving-passenger-experience-on-the-rail-connections-to-ohare-and-midway-airports.html",
-        "published": "Fri, 11 Dec 2026 16:39:21 +0000",
+        "title": "Saudi Arabia’s King Abdulaziz Airport earns ACI Level 4 customer experience accreditation",
+        "link": "https://www.passengerterminaltoday.com/news/passenger-experience/saudi-arabias-king-abdulaziz-airport-earns-aci-level-4-customer-experience-accreditation.html",
+        "published": "Tue, 08 Sep 2026 17:03:21 +0000",
         "source": "Passenger Terminal Today",
-        "first_seen": "2026-12-11"
+        "first_seen": "2026-09-11"
+      }
+    ],
+    "NA-EG-PROG-11": [
+      {
+        "title": "New airport pavement initiative launched by CAG subsidiary",
+        "link": "https://airport-world.com/new-airport-pavement-initiative-launched-by-cag-subsidiary/?utm_source=rss&utm_medium=rss&utm_campaign=new-airport-pavement-initiative-launched-by-cag-subsidiary",
+        "published": "Thu, 15 Oct 2026 10:13:57 +0000",
+        "source": "Airport World",
+        "first_seen": "2026-10-16"
+      }
+    ],
+    "EU-GB-LHR-R3": [
+      {
+        "title": "Plaza Premium Group launches Allways meet-and-assist service at Heathrow",
+        "link": "https://www.passengerterminaltoday.com/news/passenger-experience/plaza-premium-group-launches-allways-meet-and-assist-service-at-heathrow.html",
+        "published": "Mon, 14 Sep 2026 10:54:14 +0000",
+        "source": "Passenger Terminal Today",
+        "first_seen": "2026-09-14"
+      },
+      {
+        "title": "Heathrow Terminal 5 to welcome expanded No1 Lounge in spring 2027 enhancing premium experience",
+        "link": "https://www.futuretravelexperience.com/2026/09/heathrow-terminal-5-to-welcome-expanded-no1-lounge-in-spring-2027-enhancing-premium-experience/",
+        "published": "Sat, 19 Sep 2026 18:03:08 +0000",
+        "source": "Future Travel Experience",
+        "first_seen": "2026-09-20"
+      },
+      {
+        "title": "heathrow:press-release Luxury lands at Heathrow with new store openings in Terminal 5   25 September, 2026",
+        "link": "https://mediacentre.heathrow.com/pressrelease/detail/26289",
+        "published": "",
+        "source": "Heathrow Media Centre",
+        "first_seen": "2026-09-25"
+      },
+      {
+        "title": "Parliament reviews Heathrow expansion policy statement as support grows from unions, airlines and regional airports",
+        "link": "https://www.internationalairportreview.com/parliament-reviews-heathrow-expansion-policy-statement-as-support-grows-from-unions-airlines-and-regional-airports/2136717.article",
+        "published": "",
+        "source": "International Airport Review (homepage)",
+        "first_seen": "2026-10-12"
+      },
+      {
+        "title": "Met Office to keep embedded meteorologists at Heathrow in five-year contract extension",
+        "link": "https://www.passengerterminaltoday.com/news/operations-news/met-office-to-keep-embedded-meteorologists-at-heathrow-in-five-year-contract-extension.html",
+        "published": "Fri, 23 Oct 2026 14:40:03 +0000",
+        "source": "Passenger Terminal Today",
+        "first_seen": "2026-10-24"
+      },
+      {
+        "title": "heathrow:press-release Airports in every nation and region of the UK confirm their support for Heathrow expansion  23 October, 2026",
+        "link": "https://mediacentre.heathrow.com/pressrelease/detail/26442",
+        "published": "",
+        "source": "Heathrow Media Centre",
+        "first_seen": "2026-10-24"
+      },
+      {
+        "title": "UK regional airports back Heathrow third runway as RABA Group signs new memorandum of understanding",
+        "link": "https://www.internationalairportreview.com/uk-regional-airports-back-heathrow-third-runway-as-raba-group-signs-new-memorandum-of-understanding/2136853.article",
+        "published": "",
+        "source": "International Airport Review (homepage)",
+        "first_seen": "2026-10-27"
+      },
+      {
+        "title": "YouGov poll for Heathrow finds 68% of surveyed MPs back third runway",
+        "link": "https://www.passengerterminaltoday.com/news/airport/yougov-poll-for-heathrow-finds-68-of-surveyed-mps-back-third-runway.html",
+        "published": "Fri, 27 Nov 2026 09:00:32 +0000",
+        "source": "Passenger Terminal Today",
+        "first_seen": "2026-11-27"
+      },
+      {
+        "title": "In-depth: YouGov poll finds 68 per cent of MPs back Heathrow third runway expansion",
+        "link": "https://www.internationalairportreview.com/in-depth-yougov-poll-finds-68-per-cent-of-mps-back-heathrow-third-runway-expansion/2137147.article",
+        "published": "",
+        "source": "International Airport Review (homepage)",
+        "first_seen": "2026-12-02"
+      }
+    ],
+    "NA-CA-YUL-EXP": [
+      {
+        "title": "YUL Montréal–Trudeau goes live with Veovo’s Airport Operations Platform",
+        "link": "https://www.internationalairportreview.com/digital-and-automation-hub/yul-montreal-trudeau-goes-live-with-veovos-airport-operations-platform/2136492.article",
+        "published": "",
+        "source": "International Airport Review (homepage)",
+        "first_seen": "2026-09-18"
       }
     ],
     "EU-LV-RIX-TERM": [
@@ -678,41 +350,68 @@ window.AMI_SIGNALS = {
         "first_seen": "2026-09-16"
       }
     ],
-    "EU-CH-ZRH-DOCKA": [
+    "EU-IE-DUB-INFRA": [
       {
-        "title": "Zurich Airport runs automated shuttle buses without safety driver on board",
-        "link": "https://www.internationalairportreview.com/zurich-airport-runs-automated-shuttle-buses-without-safety-driver-on-board/2136593.article",
+        "title": "Dublin Airport opens new Fast Track security facilities in Terminal 1 and Terminal 2",
+        "link": "https://www.internationalairportreview.com/dublin-airport-opens-new-fast-track-security-facilities-in-terminal-1-and-terminal-2/2136650.article",
         "published": "",
         "source": "International Airport Review (homepage)",
+        "first_seen": "2026-10-05"
+      }
+    ],
+    "AP-TH-BKK-SOUTH": [
+      {
+        "title": "Bangkok Suvarnabhumi Airport welcomes new Plaza Premium dual-lounge concept",
+        "link": "https://www.futuretravelexperience.com/2026/09/bangkok-suvarnabhumi-airport-welcomes-new-plaza-premium-dual-lounge-concept/",
+        "published": "Sat, 19 Sep 2026 18:23:30 +0000",
+        "source": "Future Travel Experience",
+        "first_seen": "2026-09-20"
+      },
+      {
+        "title": "U-Tapao airport opens round the clock to receive diverted flightsSeptember 28, 2026The navy is keeping the airport available until Sunday (October 4, 2026) for flights unable to land at Suvarnabhumi or Don Mueang because of adverse weather.",
+        "link": "https://www.nationthailand.com/business/economy/40071616",
+        "published": "",
+        "source": "The Nation Thailand - business",
         "first_seen": "2026-09-28"
       },
       {
-        "title": "Part 2 – Unlocking the potential of Physical AI: Fraport, MWAA, ADR, MUC, Fraunhofer IML, ZRH and TPA on autonomous operations, smarter airports and the path to scale",
-        "link": "https://www.futuretravelexperience.com/2026/10/part-2-unlocking-the-potential-of-physical-ai-fraport-mwaa-adr-muc-fraunhofer-iml-zrh-and-tpa-on-autonomous-operations-smarter-airports-and-the-path-to-scale/",
-        "published": "Wed, 28 Oct 2026 19:42:35 +0000",
+        "title": "Plaza Premium Group opens two lounges at Bangkok Suvarnabhumi Airport",
+        "link": "https://www.passengerterminaltoday.com/news/lounge/plaza-premium-group-opens-two-lounges-at-bangkok-suvarnabhumi-airport.html",
+        "published": "Wed, 30 Sep 2026 10:00:03 +0000",
+        "source": "Passenger Terminal Today",
+        "first_seen": "2026-09-30"
+      }
+    ],
+    "ME-QA-DOH-PHB": [
+      {
+        "title": "Hamad International Airport launches complimentary wellness studio for transit passengers",
+        "link": "https://www.internationalairportreview.com/hamad-international-airport-launches-complimentary-wellness-studio-for-transit-passengers/2136457.article",
+        "published": "",
+        "source": "International Airport Review (homepage)",
+        "first_seen": "2026-09-14"
+      },
+      {
+        "title": "Airport Dimensions opens third Sleepover space at Hamad International Airport",
+        "link": "https://www.passengerterminaltoday.com/news/lounge/airport-dimensions-opens-third-sleepover-space-at-hamad-international-airport.html",
+        "published": "Wed, 16 Sep 2026 09:40:27 +0000",
+        "source": "Passenger Terminal Today",
+        "first_seen": "2026-09-16"
+      },
+      {
+        "title": "Hamad International Airport launches Travel Recovery Studio to enhance passenger wellbeing",
+        "link": "https://www.futuretravelexperience.com/2026/09/hamad-international-airport-launches-travel-recovery-studio-to-enhance-passenger-wellbeing/",
+        "published": "Tue, 15 Sep 2026 14:06:01 +0000",
         "source": "Future Travel Experience",
-        "first_seen": "2026-10-29"
-      },
+        "first_seen": "2026-09-16"
+      }
+    ],
+    "ME-JO-AMM-EXP": [
       {
-        "title": "Zurich Airport to trial four self-driving wheelchairs for passengers with reduced mobility over three years",
-        "link": "https://www.internationalairportreview.com/zurich-airport-to-trial-four-self-driving-wheelchairs-for-passengers-with-reduced-mobility-over-three-years/2137015.article",
-        "published": "",
-        "source": "International Airport Review (homepage)",
-        "first_seen": "2026-11-18"
-      },
-      {
-        "title": "Port Polska awards JSK Architects contract to design new airport’s air traffic control tower",
-        "link": "https://www.internationalairportreview.com/port-polska-awards-jsk-architects-contract-to-design-new-airports-air-traffic-control-tower/2137123.article",
-        "published": "",
-        "source": "International Airport Review (homepage)",
-        "first_seen": "2026-11-27"
-      },
-      {
-        "title": "Zurich Airport opens first of two new rapid exit taxiways on runway 34",
-        "link": "https://www.internationalairportreview.com/zurich-airport-opens-first-of-two-new-rapid-exit-taxiways-on-runway-34/2137131.article",
-        "published": "",
-        "source": "International Airport Review (homepage)",
-        "first_seen": "2026-11-30"
+        "title": "Queen Alia International seeks new concessions for expansion",
+        "link": "https://www.passengerterminaltoday.com/news/food-beverage/queen-alia-international-seeks-new-concessions-for-expansion.html",
+        "published": "Wed, 09 Sep 2026 14:11:56 +0000",
+        "source": "Passenger Terminal Today",
+        "first_seen": "2026-09-11"
       }
     ],
     "AP-IN-NIA-P1": [
@@ -745,13 +444,20 @@ window.AMI_SIGNALS = {
         "first_seen": "2026-11-05"
       }
     ],
-    "ME-SA-JED-KAIA": [
+    "AU-NSW-SYD-MP45": [
       {
-        "title": "Saudi Arabia’s King Abdulaziz Airport earns ACI Level 4 customer experience accreditation",
-        "link": "https://www.passengerterminaltoday.com/news/passenger-experience/saudi-arabias-king-abdulaziz-airport-earns-aci-level-4-customer-experience-accreditation.html",
-        "published": "Tue, 08 Sep 2026 17:03:21 +0000",
+        "title": "Taking cues from theme parks",
+        "link": "https://airport-world.com/taking-cues-from-theme-parks/?utm_source=rss&utm_medium=rss&utm_campaign=taking-cues-from-theme-parks",
+        "published": "Wed, 21 Oct 2026 05:00:53 +0000",
+        "source": "Airport World",
+        "first_seen": "2026-10-21"
+      },
+      {
+        "title": "FEATURE: Comparing airport security and operational governance – Western Sydney (WSI) and Sydney (SYD) Airports",
+        "link": "https://www.passengerterminaltoday.com/features/feature-comparing-airport-security-and-operational-governance-western-sydney-wsi-and-sydney-syd-airports.html",
+        "published": "Wed, 11 Nov 2026 11:10:57 +0000",
         "source": "Passenger Terminal Today",
-        "first_seen": "2026-09-11"
+        "first_seen": "2026-11-11"
       }
     ],
     "AU-NSW-WSI-OPEN": [
@@ -854,65 +560,6 @@ window.AMI_SIGNALS = {
         "first_seen": "2026-11-26"
       }
     ],
-    "EU-ES-BCN-DORA3": [
-      {
-        "title": "ACI Airports Innovate 2026 kicks off in Barcelona with focus on AI, Net-Zero, and operational efficiency",
-        "link": "https://aci.aero/2026/11/23/aci-airports-innovate-2026-kicks-off-in-barcelona-with-focus-on-ai-net-zero-and-operational-efficiency/",
-        "published": "Mon, 23 Nov 2026 14:54:12 +0000",
-        "source": "ACI World",
-        "first_seen": "2026-11-23"
-      }
-    ],
-    "AP-NZ-AKL-DJT": [
-      {
-        "title": "Auckland Airport passes halfway point of NZ$3.9 billion terminal programme as check-in zone nears opening",
-        "link": "https://www.internationalairportreview.com/auckland-airport-passes-halfway-point-of-nz39-billion-terminal-programme-as-check-in-zone-nears-opening/2136638.article",
-        "published": "",
-        "source": "International Airport Review (homepage)",
-        "first_seen": "2026-10-02"
-      }
-    ],
-    "AU-NSW-SYD-MP45": [
-      {
-        "title": "Taking cues from theme parks",
-        "link": "https://airport-world.com/taking-cues-from-theme-parks/?utm_source=rss&utm_medium=rss&utm_campaign=taking-cues-from-theme-parks",
-        "published": "Wed, 21 Oct 2026 05:00:53 +0000",
-        "source": "Airport World",
-        "first_seen": "2026-10-21"
-      },
-      {
-        "title": "FEATURE: Comparing airport security and operational governance – Western Sydney (WSI) and Sydney (SYD) Airports",
-        "link": "https://www.passengerterminaltoday.com/features/feature-comparing-airport-security-and-operational-governance-western-sydney-wsi-and-sydney-syd-airports.html",
-        "published": "Wed, 11 Nov 2026 11:10:57 +0000",
-        "source": "Passenger Terminal Today",
-        "first_seen": "2026-11-11"
-      }
-    ],
-    "AU-VIC-MEL-BAGS": [
-      {
-        "title": "From reactive handling to predictable flow: lessons from Aruba Airport’s ICS baggage system",
-        "link": "https://www.internationalairportreview.com/airport-operations-and-resilience/from-reactive-handling-to-predictable-flow-lessons-from-aruba-airports-ics-baggage-system/2135723.article",
-        "published": "",
-        "source": "International Airport Review (homepage)",
-        "first_seen": "2026-12-04"
-      }
-    ],
-    "EU-CZ-PRG-T12": [
-      {
-        "title": "Prague Airport introduces passenger care and multilingual measures to speed up non-Schengen border checks",
-        "link": "https://www.internationalairportreview.com/prague-airport-introduces-passenger-care-and-multilingual-measures-to-speed-up-non-schengen-border-checks/2136662.article",
-        "published": "",
-        "source": "International Airport Review (homepage)",
-        "first_seen": "2026-10-06"
-      },
-      {
-        "title": "Prague implements additional measures to help non-Schengen border checks",
-        "link": "https://www.passengerterminaltoday.com/news/check-in/prague-implements-additional-measures-to-help-non-schengen-border-checks.html",
-        "published": "Thu, 15 Oct 2026 15:14:01 +0000",
-        "source": "Passenger Terminal Today",
-        "first_seen": "2026-10-21"
-      }
-    ],
     "AP-TW-TPE-T3": [
       {
         "title": "Taiwan Taoyuan Airport unveils four refurbished Plaza Premium lounges blending local culture and enhanced CX",
@@ -922,104 +569,139 @@ window.AMI_SIGNALS = {
         "first_seen": "2026-10-01"
       }
     ],
-    "NA-EG-PROG-11": [
+    "EU-DK-CPH-T3": [
       {
-        "title": "New airport pavement initiative launched by CAG subsidiary",
-        "link": "https://airport-world.com/new-airport-pavement-initiative-launched-by-cag-subsidiary/?utm_source=rss&utm_medium=rss&utm_campaign=new-airport-pavement-initiative-launched-by-cag-subsidiary",
-        "published": "Thu, 15 Oct 2026 10:13:57 +0000",
+        "title": "Capturing pollution from aircraft emissions at Copenhagen Airport",
+        "link": "https://airport-world.com/capturing-pollution-from-aircraft-emissions-at-copenhagen-airport/?utm_source=rss&utm_medium=rss&utm_campaign=capturing-pollution-from-aircraft-emissions-at-copenhagen-airport",
+        "published": "Fri, 25 Sep 2026 15:57:46 +0000",
         "source": "Airport World",
-        "first_seen": "2026-10-16"
-      }
-    ],
-    "EU-GB-LHR-R3": [
-      {
-        "title": "Plaza Premium Group launches Allways meet-and-assist service at Heathrow",
-        "link": "https://www.passengerterminaltoday.com/news/passenger-experience/plaza-premium-group-launches-allways-meet-and-assist-service-at-heathrow.html",
-        "published": "Mon, 14 Sep 2026 10:54:14 +0000",
-        "source": "Passenger Terminal Today",
-        "first_seen": "2026-09-14"
+        "first_seen": "2026-09-26"
       },
       {
-        "title": "Heathrow Terminal 5 to welcome expanded No1 Lounge in spring 2027 enhancing premium experience",
-        "link": "https://www.futuretravelexperience.com/2026/09/heathrow-terminal-5-to-welcome-expanded-no1-lounge-in-spring-2027-enhancing-premium-experience/",
-        "published": "Sat, 19 Sep 2026 18:03:08 +0000",
+        "title": "SAS reveals new Copenhagen Airport lounge focused on premium CX and smarter space management",
+        "link": "https://www.futuretravelexperience.com/2026/10/sas-reveals-new-copenhagen-airport-lounge-focused-on-premium-cx-and-smarter-space-management/",
+        "published": "Sun, 04 Oct 2026 13:29:30 +0000",
+        "source": "Future Travel Experience",
+        "first_seen": "2026-10-05"
+      },
+      {
+        "title": "Busy October of traffic growth for Copenhagen Airport",
+        "link": "https://airport-world.com/busy-october-of-traffic-growth-for-copenhagen-airport/?utm_source=rss&utm_medium=rss&utm_campaign=busy-october-of-traffic-growth-for-copenhagen-airport",
+        "published": "Tue, 03 Nov 2026 08:15:21 +0000",
+        "source": "Airport World",
+        "first_seen": "2026-11-03"
+      }
+    ],
+    "EU-GB-LGW-NR": [
+      {
+        "title": "London Gatwick launches largest ever food and beverage tender",
+        "link": "https://www.passengerterminaltoday.com/news/food-beverage/london-gatwick-launches-largest-ever-food-and-beverage-tender.html",
+        "published": "Wed, 16 Sep 2026 14:07:20 +0000",
+        "source": "Passenger Terminal Today",
+        "first_seen": "2026-09-17"
+      },
+      {
+        "title": "London Gatwick Airport launches largest ever food and beverage tender across both terminals",
+        "link": "https://www.internationalairportreview.com/london-gatwick-airport-launches-largest-ever-food-and-beverage-tender-across-both-terminals/2136500.article",
+        "published": "",
+        "source": "International Airport Review (homepage)",
+        "first_seen": "2026-09-18"
+      },
+      {
+        "title": "Stewart Wingate named next chair of London Gatwick",
+        "link": "https://www.passengerterminaltoday.com/news/personnel/stewart-wingate-named-next-chair-of-london-gatwick.html",
+        "published": "Fri, 18 Sep 2026 13:19:37 +0000",
+        "source": "Passenger Terminal Today",
+        "first_seen": "2026-09-19"
+      },
+      {
+        "title": "London Gatwick to take advertising estate in-house",
+        "link": "https://www.passengerterminaltoday.com/news/operations-news/london-gatwick-to-take-advertising-estate-in-house.html",
+        "published": "Wed, 21 Oct 2026 14:21:06 +0000",
+        "source": "Passenger Terminal Today",
+        "first_seen": "2026-10-22"
+      },
+      {
+        "title": "London Gatwick announces £7bn expansion with 2035 dual-runway target",
+        "link": "https://www.passengerterminaltoday.com/news/construction-architecture/london-gatwick-announces-7bn-expansion-with-2035-dual-runway-target.html",
+        "published": "Mon, 14 Dec 2026 14:39:13 +0000",
+        "source": "Passenger Terminal Today",
+        "first_seen": "2026-12-15"
+      }
+    ],
+    "NA-US-DFW-TF": [
+      {
+        "title": "IAG, DFW, All Nippon Airways, MUC, Turkish Airlines and Japan Airport Terminal among winners in FTE Global Pioneer Awards 2026",
+        "link": "https://www.futuretravelexperience.com/2026/09/iag-dfw-all-nippon-airways-muc-turkish-airlines-and-japan-airport-terminal-among-winners-in-fte-global-pioneer-awards-2026/",
+        "published": "Wed, 09 Sep 2026 03:56:40 +0000",
+        "source": "Future Travel Experience",
+        "first_seen": "2026-09-12"
+      },
+      {
+        "title": "DFW adds more than a dozen new dining and retail concessions",
+        "link": "https://www.passengerterminaltoday.com/news/retail/dfw-adds-more-than-a-dozen-new-dining-and-retail-concessions.html",
+        "published": "Fri, 18 Sep 2026 12:53:43 +0000",
+        "source": "Passenger Terminal Today",
+        "first_seen": "2026-09-19"
+      },
+      {
+        "title": "DFW expands premium airport experience with new lounges and enhanced services",
+        "link": "https://www.futuretravelexperience.com/2026/09/dfw-expands-premium-airport-experience-with-new-lounges-and-enhanced-services/",
+        "published": "Sat, 19 Sep 2026 18:43:12 +0000",
         "source": "Future Travel Experience",
         "first_seen": "2026-09-20"
       },
       {
-        "title": "heathrow:press-release Luxury lands at Heathrow with new store openings in Terminal 5   25 September, 2026",
-        "link": "https://mediacentre.heathrow.com/pressrelease/detail/26289",
-        "published": "",
-        "source": "Heathrow Media Centre",
-        "first_seen": "2026-09-25"
-      },
-      {
-        "title": "Parliament reviews Heathrow expansion policy statement as support grows from unions, airlines and regional airports",
-        "link": "https://www.internationalairportreview.com/parliament-reviews-heathrow-expansion-policy-statement-as-support-grows-from-unions-airlines-and-regional-airports/2136717.article",
+        "title": "DFW Airport opens 90,000 sq ft central receiving and distribution centre for terminal deliveries",
+        "link": "https://www.internationalairportreview.com/dfw-airport-opens-90000-sq-ft-central-receiving-and-distribution-centre-for-terminal-deliveries/2136628.article",
         "published": "",
         "source": "International Airport Review (homepage)",
-        "first_seen": "2026-10-12"
+        "first_seen": "2026-10-01"
       },
       {
-        "title": "Met Office to keep embedded meteorologists at Heathrow in five-year contract extension",
-        "link": "https://www.passengerterminaltoday.com/news/operations-news/met-office-to-keep-embedded-meteorologists-at-heathrow-in-five-year-contract-extension.html",
-        "published": "Fri, 23 Oct 2026 14:40:03 +0000",
+        "title": "DFW opens logistics facility to support expanded dining, shopping and lounge options",
+        "link": "https://www.passengerterminaltoday.com/news/food-beverage/dfw-opens-logistics-facility-to-support-expanded-dining-shopping-and-lounge-options.html",
+        "published": "Thu, 01 Oct 2026 15:32:57 +0000",
         "source": "Passenger Terminal Today",
-        "first_seen": "2026-10-24"
+        "first_seen": "2026-10-02"
       },
       {
-        "title": "heathrow:press-release Airports in every nation and region of the UK confirm their support for Heathrow expansion  23 October, 2026",
-        "link": "https://mediacentre.heathrow.com/pressrelease/detail/26442",
-        "published": "",
-        "source": "Heathrow Media Centre",
-        "first_seen": "2026-10-24"
-      },
-      {
-        "title": "UK regional airports back Heathrow third runway as RABA Group signs new memorandum of understanding",
-        "link": "https://www.internationalairportreview.com/uk-regional-airports-back-heathrow-third-runway-as-raba-group-signs-new-memorandum-of-understanding/2136853.article",
+        "title": "Bahrain awards Golden Licenses to four projects worth USD 3.89 billion, including aviation MRO ventures",
+        "link": "https://www.internationalairportreview.com/bahrain-awards-golden-licenses-to-four-projects-worth-usd-389-billion-including-aviation-mro-ventures/2136901.article",
         "published": "",
         "source": "International Airport Review (homepage)",
-        "first_seen": "2026-10-27"
+        "first_seen": "2026-11-02"
       },
       {
-        "title": "YouGov poll for Heathrow finds 68% of surveyed MPs back third runway",
-        "link": "https://www.passengerterminaltoday.com/news/airport/yougov-poll-for-heathrow-finds-68-of-surveyed-mps-back-third-runway.html",
-        "published": "Fri, 27 Nov 2026 09:00:32 +0000",
+        "title": "VIDEO: DFW installs six prefabricated modules for Terminal F Skylink station",
+        "link": "https://www.passengerterminaltoday.com/news/construction-architecture/video-dfw-installs-six-prefabricated-modules-for-terminal-f-skylink-station.html",
+        "published": "Thu, 05 Nov 2026 11:44:30 +0000",
         "source": "Passenger Terminal Today",
-        "first_seen": "2026-11-27"
+        "first_seen": "2026-11-05"
       },
       {
-        "title": "In-depth: YouGov poll finds 68 per cent of MPs back Heathrow third runway expansion",
-        "link": "https://www.internationalairportreview.com/in-depth-yougov-poll-finds-68-per-cent-of-mps-back-heathrow-third-runway-expansion/2137147.article",
+        "title": "Dallas Fort Worth Airport ranked fastest large-hub airport for public Wi-Fi in U.S. study",
+        "link": "https://www.internationalairportreview.com/dallas-fort-worth-airport-ranked-fastest-large-hub-airport-for-public-wi-fi-in-us-study/2137082.article",
         "published": "",
         "source": "International Airport Review (homepage)",
-        "first_seen": "2026-12-02"
+        "first_seen": "2026-11-25"
+      },
+      {
+        "title": "Strabag, NDI Group land road contracts worth $201m for Poland’s new airport",
+        "link": "https://www.globalconstructionreview.com/strabag-ndi-group-land-road-contracts-worth-201m-for-polands-new-airport/",
+        "published": "Fri, 04 Dec 2026 13:43:02 +0000",
+        "source": "Global Construction Review",
+        "first_seen": "2026-12-04"
       }
     ],
-    "AP-TH-BKK-SOUTH": [
+    "EU-CH-ZRH-DOCKA": [
       {
-        "title": "Bangkok Suvarnabhumi Airport welcomes new Plaza Premium dual-lounge concept",
-        "link": "https://www.futuretravelexperience.com/2026/09/bangkok-suvarnabhumi-airport-welcomes-new-plaza-premium-dual-lounge-concept/",
-        "published": "Sat, 19 Sep 2026 18:23:30 +0000",
-        "source": "Future Travel Experience",
-        "first_seen": "2026-09-20"
-      },
-      {
-        "title": "U-Tapao airport opens round the clock to receive diverted flightsSeptember 28, 2026The navy is keeping the airport available until Sunday (October 4, 2026) for flights unable to land at Suvarnabhumi or Don Mueang because of adverse weather.",
-        "link": "https://www.nationthailand.com/business/economy/40071616",
+        "title": "Zurich Airport runs automated shuttle buses without safety driver on board",
+        "link": "https://www.internationalairportreview.com/zurich-airport-runs-automated-shuttle-buses-without-safety-driver-on-board/2136593.article",
         "published": "",
-        "source": "The Nation Thailand - business",
+        "source": "International Airport Review (homepage)",
         "first_seen": "2026-09-28"
       },
-      {
-        "title": "Plaza Premium Group opens two lounges at Bangkok Suvarnabhumi Airport",
-        "link": "https://www.passengerterminaltoday.com/news/lounge/plaza-premium-group-opens-two-lounges-at-bangkok-suvarnabhumi-airport.html",
-        "published": "Wed, 30 Sep 2026 10:00:03 +0000",
-        "source": "Passenger Terminal Today",
-        "first_seen": "2026-09-30"
-      }
-    ],
-    "NA-US-TPA-AIRSIDED": [
       {
         "title": "Part 2 – Unlocking the potential of Physical AI: Fraport, MWAA, ADR, MUC, Fraunhofer IML, ZRH and TPA on autonomous operations, smarter airports and the path to scale",
         "link": "https://www.futuretravelexperience.com/2026/10/part-2-unlocking-the-potential-of-physical-ai-fraport-mwaa-adr-muc-fraunhofer-iml-zrh-and-tpa-on-autonomous-operations-smarter-airports-and-the-path-to-scale/",
@@ -1028,27 +710,57 @@ window.AMI_SIGNALS = {
         "first_seen": "2026-10-29"
       },
       {
-        "title": "Tampa International Airport introduces dedicated CLEAR+ Lanes and automated eGates",
-        "link": "https://www.futuretravelexperience.com/2026/11/tampa-international-airport-introduces-dedicated-clear-lanes-and-automated-egates/",
-        "published": "Sun, 29 Nov 2026 07:56:31 +0000",
-        "source": "Future Travel Experience",
-        "first_seen": "2026-11-29"
-      },
-      {
-        "title": "Tampa International opens new biometric verification lanes",
-        "link": "https://www.passengerterminaltoday.com/news/biometrics/tampa-international-opens-new-biometric-verification-lanes.html",
-        "published": "Mon, 07 Dec 2026 16:22:15 +0000",
-        "source": "Passenger Terminal Today",
-        "first_seen": "2026-12-07"
-      }
-    ],
-    "NA-CA-YUL-EXP": [
-      {
-        "title": "YUL Montréal–Trudeau goes live with Veovo’s Airport Operations Platform",
-        "link": "https://www.internationalairportreview.com/digital-and-automation-hub/yul-montreal-trudeau-goes-live-with-veovos-airport-operations-platform/2136492.article",
+        "title": "Zurich Airport to trial four self-driving wheelchairs for passengers with reduced mobility over three years",
+        "link": "https://www.internationalairportreview.com/zurich-airport-to-trial-four-self-driving-wheelchairs-for-passengers-with-reduced-mobility-over-three-years/2137015.article",
         "published": "",
         "source": "International Airport Review (homepage)",
-        "first_seen": "2026-09-18"
+        "first_seen": "2026-11-18"
+      },
+      {
+        "title": "Port Polska awards JSK Architects contract to design new airport’s air traffic control tower",
+        "link": "https://www.internationalairportreview.com/port-polska-awards-jsk-architects-contract-to-design-new-airports-air-traffic-control-tower/2137123.article",
+        "published": "",
+        "source": "International Airport Review (homepage)",
+        "first_seen": "2026-11-27"
+      },
+      {
+        "title": "Zurich Airport opens first of two new rapid exit taxiways on runway 34",
+        "link": "https://www.internationalairportreview.com/zurich-airport-opens-first-of-two-new-rapid-exit-taxiways-on-runway-34/2137131.article",
+        "published": "",
+        "source": "International Airport Review (homepage)",
+        "first_seen": "2026-11-30"
+      }
+    ],
+    "NA-US-LAX-LAMP": [
+      {
+        "title": "5 minutes with John Ackerman, CEO of Los Angeles International Airport",
+        "link": "https://www.internationalairportreview.com/5-minutes-with-john-ackerman-ceo-of-los-angeles-international-airport/2136578.article",
+        "published": "",
+        "source": "International Airport Review (homepage)",
+        "first_seen": "2026-09-25"
+      },
+      {
+        "title": "Los Angeles World Airports partners with local brands to transform its dining and retail offering at LAX",
+        "link": "https://www.futuretravelexperience.com/2026/11/los-angeles-world-airports-partners-with-local-brands-to-transform-its-dining-and-retail-offering-at-lax/",
+        "published": "Sun, 01 Nov 2026 15:20:25 +0000",
+        "source": "Future Travel Experience",
+        "first_seen": "2026-11-02"
+      }
+    ],
+    "ME-AE-DWC-EXP": [
+      {
+        "title": "Dubai Metro to extend to Al Maktoum International Airport City by 2031",
+        "link": "https://www.constructionweekonline.com/projects-tenders/dubai-metro-to-extend-to-al-maktoum-international-airport-city-by-2031",
+        "published": "Tue, 10 Nov 2026 12:02:55 +0000",
+        "source": "Construction Week Online",
+        "first_seen": "2026-11-20"
+      },
+      {
+        "title": "Dubai awards AED 56.5bn in contracts for Al Maktoum International Airport",
+        "link": "https://www.constructionweekonline.com/people/appointments/dubai-awards-aed-56-5bn-in-contracts-for-al-maktoum-international-airport",
+        "published": "Thu, 26 Nov 2026 09:29:21 +0000",
+        "source": "Construction Week Online",
+        "first_seen": "2026-11-30"
       }
     ],
     "AU-QLD-BNE-MP26": [
@@ -1167,41 +879,368 @@ window.AMI_SIGNALS = {
         "first_seen": "2026-12-11"
       }
     ],
-    "EU-GB-LGW-NR": [
+    "NA-MX-MTY-OMA": [
       {
-        "title": "London Gatwick launches largest ever food and beverage tender",
-        "link": "https://www.passengerterminaltoday.com/news/food-beverage/london-gatwick-launches-largest-ever-food-and-beverage-tender.html",
-        "published": "Wed, 16 Sep 2026 14:07:20 +0000",
-        "source": "Passenger Terminal Today",
-        "first_seen": "2026-09-17"
-      },
-      {
-        "title": "London Gatwick Airport launches largest ever food and beverage tender across both terminals",
-        "link": "https://www.internationalairportreview.com/london-gatwick-airport-launches-largest-ever-food-and-beverage-tender-across-both-terminals/2136500.article",
+        "title": "Monterrey Airport prepares to open new domestic baggage claim hall with flight-level bag tracking",
+        "link": "https://www.internationalairportreview.com/monterrey-airport-prepares-to-open-new-domestic-baggage-claim-hall-with-flight-level-bag-tracking/2136862.article",
         "published": "",
         "source": "International Airport Review (homepage)",
-        "first_seen": "2026-09-18"
+        "first_seen": "2026-10-28"
       },
       {
-        "title": "Stewart Wingate named next chair of London Gatwick",
-        "link": "https://www.passengerterminaltoday.com/news/personnel/stewart-wingate-named-next-chair-of-london-gatwick.html",
-        "published": "Fri, 18 Sep 2026 13:19:37 +0000",
+        "title": "OMA to open five-carousel baggage claim hall at Monterrey International",
+        "link": "https://www.passengerterminaltoday.com/news/baggage/oma-to-open-five-carousel-baggage-claim-hall-at-monterrey-international.html",
+        "published": "Mon, 02 Nov 2026 09:09:31 +0000",
         "source": "Passenger Terminal Today",
-        "first_seen": "2026-09-19"
+        "first_seen": "2026-11-02"
+      }
+    ],
+    "NA-US-SEA-SCONC": [
+      {
+        "title": "Hudson-led joint venture awarded three duty-free locations as part of Seattle-Tacoma Airport expansion",
+        "link": "https://www.internationalairportreview.com/hudson-led-joint-venture-awarded-three-duty-free-locations-as-part-of-seattle-tacoma-airport-expansion/2136679.article",
+        "published": "",
+        "source": "International Airport Review (homepage)",
+        "first_seen": "2026-10-07"
       },
       {
-        "title": "London Gatwick to take advertising estate in-house",
-        "link": "https://www.passengerterminaltoday.com/news/operations-news/london-gatwick-to-take-advertising-estate-in-house.html",
-        "published": "Wed, 21 Oct 2026 14:21:06 +0000",
+        "title": "Seattle-Tacoma plans major duty free expansion to enhance airport shopping experience",
+        "link": "https://www.futuretravelexperience.com/2026/10/seattle-tacoma-plans-major-duty-free-expansion-to-enhance-airport-shopping-experience/",
+        "published": "Sun, 11 Oct 2026 09:27:44 +0000",
+        "source": "Future Travel Experience",
+        "first_seen": "2026-10-11"
+      }
+    ],
+    "AP-TH-DMK-P3": [
+      {
+        "title": "U-Tapao airport opens round the clock to receive diverted flightsSeptember 28, 2026The navy is keeping the airport available until Sunday (October 4, 2026) for flights unable to land at Suvarnabhumi or Don Mueang because of adverse weather.",
+        "link": "https://www.nationthailand.com/business/economy/40071616",
+        "published": "",
+        "source": "The Nation Thailand - business",
+        "first_seen": "2026-09-28"
+      }
+    ],
+    "AU-WA-PER-MP26": [
+      {
+        "title": "Bristol Airport solar arrays generate record renewable energy, up 20 per cent on 2025 levels",
+        "link": "https://www.internationalairportreview.com/bristol-airport-solar-arrays-generate-record-renewable-energy-up-20-per-cent-on-2025-levels/2136727.article",
+        "published": "",
+        "source": "International Airport Review (homepage)",
+        "first_seen": "2026-10-13"
+      },
+      {
+        "title": "Perth Airport celebrates 30-year partnership with Delaware North",
+        "link": "https://airport-world.com/perth-airport-celebrates-30-year-partnership-with-delaware-north/?utm_source=rss&utm_medium=rss&utm_campaign=perth-airport-celebrates-30-year-partnership-with-delaware-north",
+        "published": "Fri, 16 Oct 2026 11:34:28 +0000",
+        "source": "Airport World",
+        "first_seen": "2026-10-17"
+      },
+      {
+        "title": "Delaware North’s Perth Airport workforce grows from 30 to more than 320 in 30 years",
+        "link": "https://www.passengerterminaltoday.com/news/food-beverage/delaware-norths-perth-airport-workforce-grows-from-30-to-more-than-320-in-30-years.html",
+        "published": "Mon, 19 Oct 2026 15:57:57 +0000",
+        "source": "Passenger Terminal Today",
+        "first_seen": "2026-10-21"
+      },
+      {
+        "title": "Perth Airport seeks hospitality and entertainment operators for new Runway Entertainment Precinct",
+        "link": "https://www.passengerterminaltoday.com/news/retail/perth-airport-seeks-hospitality-and-entertainment-operators-for-new-runway-entertainment-precinct.html",
+        "published": "Thu, 22 Oct 2026 10:49:25 +0000",
         "source": "Passenger Terminal Today",
         "first_seen": "2026-10-22"
       },
       {
-        "title": "London Gatwick announces £7bn expansion with 2035 dual-runway target",
-        "link": "https://www.passengerterminaltoday.com/news/construction-architecture/london-gatwick-announces-7bn-expansion-with-2035-dual-runway-target.html",
-        "published": "Mon, 14 Dec 2026 14:39:13 +0000",
+        "title": "Skyfields invites hospitality and entertainment operators to help shape 3.12-hectare precinct at Perth Airport",
+        "link": "https://www.internationalairportreview.com/skyfields-invites-hospitality-and-entertainment-operators-to-help-shape-312-hectare-precinct-at-perth-airport/2136803.article",
+        "published": "",
+        "source": "International Airport Review (homepage)",
+        "first_seen": "2026-10-22"
+      },
+      {
+        "title": "Perth Airport reveals concept designs for new terminal with 22 contact gates and automated processing",
+        "link": "https://www.internationalairportreview.com/perth-airport-reveals-concept-designs-for-new-terminal-with-22-contact-gates-and-automated-processing/2136837.article",
+        "published": "",
+        "source": "International Airport Review (homepage)",
+        "first_seen": "2026-10-26"
+      },
+      {
+        "title": "Perth Airport reveals updated designs for new terminal",
+        "link": "https://airport-world.com/perth-airport-reveals-new-concept-designs-for-new-terminal/?utm_source=rss&utm_medium=rss&utm_campaign=perth-airport-reveals-new-concept-designs-for-new-terminal",
+        "published": "Mon, 26 Oct 2026 09:54:13 +0000",
+        "source": "Airport World",
+        "first_seen": "2026-10-26"
+      },
+      {
+        "title": "Perth Airport releases concept designs for new terminal",
+        "link": "https://www.passengerterminaltoday.com/news/terminal/perth-airport-releases-concept-designs-for-new-terminal.html",
+        "published": "Mon, 26 Oct 2026 12:57:48 +0000",
         "source": "Passenger Terminal Today",
-        "first_seen": "2026-12-15"
+        "first_seen": "2026-10-27"
+      },
+      {
+        "title": "Perth Airport unveils New Terminal designs focused on passenger experience and efficiency",
+        "link": "https://www.futuretravelexperience.com/2026/10/perth-airport-unveils-new-terminal-designs-focused-on-passenger-experience-and-efficiency/",
+        "published": "Wed, 28 Oct 2026 17:34:26 +0000",
+        "source": "Future Travel Experience",
+        "first_seen": "2026-10-29"
+      },
+      {
+        "title": "Perth Airport to move all Terminal 1 pickup and drop-off to new P1 hub",
+        "link": "https://www.passengerterminaltoday.com/news/operations-news/perth-airport-to-move-all-terminal-1-pickup-and-drop-off-to-new-p1-hub.html",
+        "published": "Mon, 02 Nov 2026 11:25:46 +0000",
+        "source": "Passenger Terminal Today",
+        "first_seen": "2026-11-02"
+      },
+      {
+        "title": "Major changes to Terminal 1 access at Perth Airport",
+        "link": "https://airport-world.com/major-changes-to-terminal-1-access-at-perth-airport/?utm_source=rss&utm_medium=rss&utm_campaign=major-changes-to-terminal-1-access-at-perth-airport",
+        "published": "Mon, 02 Nov 2026 08:26:34 +0000",
+        "source": "Airport World",
+        "first_seen": "2026-11-02"
+      },
+      {
+        "title": "Sydney Airport and Plaza Premium Group to open new pay-per-use domestic lounge",
+        "link": "https://www.futuretravelexperience.com/2026/11/sydney-airport-and-plaza-premium-group-to-open-new-pay-per-use-domestic-lounge/",
+        "published": "Sun, 08 Nov 2026 15:22:07 +0000",
+        "source": "Future Travel Experience",
+        "first_seen": "2026-11-09"
+      },
+      {
+        "title": "Perth Airport set to open new P1 transportation hub",
+        "link": "https://www.passengerterminaltoday.com/news/parking/perth-airport-set-to-open-new-p1-transportation-hub.html",
+        "published": "Tue, 17 Nov 2026 11:31:11 +0000",
+        "source": "Passenger Terminal Today",
+        "first_seen": "2026-11-17"
+      },
+      {
+        "title": "European airport passenger traffic rises 3.2 per cent in September as winter capacity growth slows",
+        "link": "https://www.internationalairportreview.com/european-airport-passenger-traffic-rises-32-per-cent-in-september-as-winter-capacity-growth-slows/2137035.article",
+        "published": "",
+        "source": "International Airport Review (homepage)",
+        "first_seen": "2026-11-19"
+      },
+      {
+        "title": "In-depth: YouGov poll finds 68 per cent of MPs back Heathrow third runway expansion",
+        "link": "https://www.internationalairportreview.com/in-depth-yougov-poll-finds-68-per-cent-of-mps-back-heathrow-third-runway-expansion/2137147.article",
+        "published": "",
+        "source": "International Airport Review (homepage)",
+        "first_seen": "2026-12-02"
+      },
+      {
+        "title": "Incheon Airport AI agent trial cuts weather warning response time by 65 per cent",
+        "link": "https://www.internationalairportreview.com/incheon-airport-ai-agent-trial-cuts-weather-warning-response-time-by-65-per-cent/2137199.article",
+        "published": "",
+        "source": "International Airport Review (homepage)",
+        "first_seen": "2026-12-08"
+      }
+    ],
+    "NA-US-AUS-JOURNEY": [
+      {
+        "title": "Austin-Bergstrom advances Journey With AUS expansion with Concourse M ground-breaking",
+        "link": "https://www.futuretravelexperience.com/2026/10/austin-bergstrom-advances-journey-with-aus-expansion-with-concourse-m-ground-breaking/",
+        "published": "Sun, 18 Oct 2026 13:00:11 +0000",
+        "source": "Future Travel Experience",
+        "first_seen": "2026-10-19"
+      }
+    ],
+    "AP-IN-NMP2-OMDA": [
+      {
+        "title": "Fraport Group’s global airport portfolio prove value in year to date",
+        "link": "https://airport-world.com/fraport-group-hails-robust-performance-in-year-to-date/?utm_source=rss&utm_medium=rss&utm_campaign=fraport-group-hails-robust-performance-in-year-to-date",
+        "published": "Wed, 04 Nov 2026 12:07:00 +0000",
+        "source": "Airport World",
+        "first_seen": "2026-11-04"
+      }
+    ],
+    "EU-ES-BCN-DORA3": [
+      {
+        "title": "ACI Airports Innovate 2026 kicks off in Barcelona with focus on AI, Net-Zero, and operational efficiency",
+        "link": "https://aci.aero/2026/11/23/aci-airports-innovate-2026-kicks-off-in-barcelona-with-focus-on-ai-net-zero-and-operational-efficiency/",
+        "published": "Mon, 23 Nov 2026 14:54:12 +0000",
+        "source": "ACI World",
+        "first_seen": "2026-11-23"
+      }
+    ],
+    "EU-IT-FCO-DEVPLAN": [
+      {
+        "title": "Electric bus fleet expanded by dnata at Rome Fiumicino",
+        "link": "https://airport-world.com/electric-bus-fleet-expanded-by-dnata-at-rome-fiumicino/?utm_source=rss&utm_medium=rss&utm_campaign=electric-bus-fleet-expanded-by-dnata-at-rome-fiumicino",
+        "published": "Fri, 30 Oct 2026 10:11:08 +0000",
+        "source": "Airport World",
+        "first_seen": "2026-10-30"
+      }
+    ],
+    "AP-NZ-AKL-DJT": [
+      {
+        "title": "Auckland Airport passes halfway point of NZ$3.9 billion terminal programme as check-in zone nears opening",
+        "link": "https://www.internationalairportreview.com/auckland-airport-passes-halfway-point-of-nz39-billion-terminal-programme-as-check-in-zone-nears-opening/2136638.article",
+        "published": "",
+        "source": "International Airport Review (homepage)",
+        "first_seen": "2026-10-02"
+      }
+    ],
+    "NA-US-IAH-TB": [
+      {
+        "title": "Enhancing the passenger experience at Houston’s Bush Intercontinental Airport",
+        "link": "https://airport-world.com/new-facilities-to-enhance-passenger-experience-at-houstons-bush-intercontinental-airport/?utm_source=rss&utm_medium=rss&utm_campaign=new-facilities-to-enhance-passenger-experience-at-houstons-bush-intercontinental-airport",
+        "published": "Fri, 11 Sep 2026 10:00:32 +0000",
+        "source": "Airport World",
+        "first_seen": "2026-09-11"
+      },
+      {
+        "title": "Sneak preview of United’s new Terminal B North Concourse at IAH",
+        "link": "https://airport-world.com/sneak-preview-of-uniteds-new-terminal-b-north-concourse-at-iah/?utm_source=rss&utm_medium=rss&utm_campaign=sneak-preview-of-uniteds-new-terminal-b-north-concourse-at-iah",
+        "published": "Wed, 21 Oct 2026 17:32:16 +0000",
+        "source": "Airport World",
+        "first_seen": "2026-10-22"
+      },
+      {
+        "title": "United opens new concourse at George Bush Intercontinental Airport with enhanced passenger amenities",
+        "link": "https://www.futuretravelexperience.com/2026/10/united-opens-new-concourse-at-george-bush-intercontinental-airport-with-enhanced-passenger-amenities/",
+        "published": "Wed, 28 Oct 2026 19:17:30 +0000",
+        "source": "Future Travel Experience",
+        "first_seen": "2026-10-29"
+      },
+      {
+        "title": "Concourse E unveiled at Washington Dulles International Airport",
+        "link": "https://airport-world.com/concourse-e-unveiled-at-washington-dulles-international-airport/?utm_source=rss&utm_medium=rss&utm_campaign=concourse-e-unveiled-at-washington-dulles-international-airport",
+        "published": "Mon, 09 Nov 2026 19:54:35 +0000",
+        "source": "Airport World",
+        "first_seen": "2026-11-10"
+      },
+      {
+        "title": "United Airlines add 14 gates at Washington Dulles International as Concourse E opens",
+        "link": "https://www.passengerterminaltoday.com/news/construction-architecture/united-airlines-add-14-gates-at-washington-dulles-international-as-concourse-e-opens.html",
+        "published": "Thu, 12 Nov 2026 14:30:19 +0000",
+        "source": "Passenger Terminal Today",
+        "first_seen": "2026-11-13"
+      },
+      {
+        "title": "United Airlines and MWAA unveil new concourse at Washington Dulles International Airport",
+        "link": "https://www.futuretravelexperience.com/2026/11/united-airlines-and-mwaa-unveil-new-concourse-at-washington-dulles-international-airport/",
+        "published": "Thu, 26 Nov 2026 11:51:17 +0000",
+        "source": "Future Travel Experience",
+        "first_seen": "2026-11-26"
+      }
+    ],
+    "EU-GR-ATH-EXP": [
+      {
+        "title": "FEATURE: Athens International Airport on conversational AI and customer experience",
+        "link": "https://www.passengerterminaltoday.com/news/it-software/feature-athens-international-airport-on-conversational-ai-and-customer-experience.html",
+        "published": "Sat, 24 Oct 2026 15:10:55 +0000",
+        "source": "Passenger Terminal Today",
+        "first_seen": "2026-10-25"
+      }
+    ],
+    "EU-NL-AMS-SOUTH": [
+      {
+        "title": "Schiphol airport to get house in order with five, nine-year contracts",
+        "link": "https://www.globalconstructionreview.com/schiphol-airport-to-get-house-in-order-with-five-nine-year-contracts/",
+        "published": "Tue, 06 Oct 2026 13:06:52 +0000",
+        "source": "Global Construction Review",
+        "first_seen": "2026-10-07"
+      },
+      {
+        "title": "NEW WEBINAR: Stop searching, start serving – PRM operations showcase from Amsterdam Airport",
+        "link": "https://www.passengerterminaltoday.com/news/accessibility/new-webinar-stop-searching-start-serving-prm-operations-showcase-from-amsterdam-airport.html",
+        "published": "Mon, 26 Oct 2026 10:42:02 +0000",
+        "source": "Passenger Terminal Today",
+        "first_seen": "2026-10-26"
+      },
+      {
+        "title": "Royal Schiphol Group seeks to raise Maastricht Aachen Airport stake to 80%",
+        "link": "https://www.passengerterminaltoday.com/news/operations-news/royal-schiphol-group-seeks-to-raise-maastricht-aachen-airport-stake-to-80.html",
+        "published": "Mon, 09 Nov 2026 16:31:57 +0000",
+        "source": "Passenger Terminal Today",
+        "first_seen": "2026-11-10"
+      }
+    ],
+    "NA-US-ORD-TAP": [
+      {
+        "title": "World’s busiest airports revealed in latest global rankings",
+        "link": "https://aci.aero/2026/04/14/worlds-busiest-airports-revealed-in-latest-global-rankings/",
+        "published": "Tue, 14 Apr 2026 11:35:28 +0000",
+        "source": "ACI World",
+        "first_seen": "2026-09-12"
+      },
+      {
+        "title": "Chicago O’Hare breaks ground on $917 million Concourse E project to add 24 gates and expand capacity",
+        "link": "https://www.futuretravelexperience.com/2026/11/chicago-ohare-breaks-ground-on-917-million-concourse-e-project-to-add-24-gates-and-expand-capacity/",
+        "published": "Thu, 26 Nov 2026 11:45:36 +0000",
+        "source": "Future Travel Experience",
+        "first_seen": "2026-11-26"
+      },
+      {
+        "title": "FEATURE: Google Public Sector and Chicago’s CTA AI initiative – improving passenger experience on the rail connections to O’Hare and Midway Airports",
+        "link": "https://www.passengerterminaltoday.com/features/feature-google-public-sector-and-chicagos-cta-ai-initiative-improving-passenger-experience-on-the-rail-connections-to-ohare-and-midway-airports.html",
+        "published": "Fri, 11 Dec 2026 16:39:21 +0000",
+        "source": "Passenger Terminal Today",
+        "first_seen": "2026-12-11"
+      }
+    ],
+    "AP-SG-SIN-T5": [
+      {
+        "title": "DHL to open healthcare logistics center at Changi Airport",
+        "link": "https://www.passengerterminaltoday.com/news/operations-news/dhl-to-open-healthcare-logistics-center-at-changi-airport.html",
+        "published": "Mon, 07 Sep 2026 13:37:35 +0000",
+        "source": "Passenger Terminal Today",
+        "first_seen": "2026-09-11"
+      },
+      {
+        "title": "The Changi experience: Inside one of aviation’s most recognised brands",
+        "link": "https://www.internationalairportreview.com/the-changi-experience-inside-one-of-aviations-most-recognised-brands/1671478.article",
+        "published": "",
+        "source": "International Airport Review (homepage)",
+        "first_seen": "2026-09-11"
+      },
+      {
+        "title": "New airport pavement initiative launched by CAG subsidiary",
+        "link": "https://airport-world.com/new-airport-pavement-initiative-launched-by-cag-subsidiary/?utm_source=rss&utm_medium=rss&utm_campaign=new-airport-pavement-initiative-launched-by-cag-subsidiary",
+        "published": "Thu, 15 Oct 2026 10:13:57 +0000",
+        "source": "Airport World",
+        "first_seen": "2026-10-16"
+      },
+      {
+        "title": "Passenger and cargo demand remain resilient at Singapore Changi",
+        "link": "https://airport-world.com/passenger-and-cargo-demand-remain-resilient-at-singapore-changi/?utm_source=rss&utm_medium=rss&utm_campaign=passenger-and-cargo-demand-remain-resilient-at-singapore-changi",
+        "published": "Mon, 19 Oct 2026 07:59:01 +0000",
+        "source": "Airport World",
+        "first_seen": "2026-10-19"
+      },
+      {
+        "title": "Changi Airports International unveils innovation-focused Airport Pavement Centre of Excellence",
+        "link": "https://www.futuretravelexperience.com/2026/10/changi-airports-international-unveils-innovation-focused-airport-pavement-centre-of-excellence/",
+        "published": "Sun, 18 Oct 2026 13:23:36 +0000",
+        "source": "Future Travel Experience",
+        "first_seen": "2026-10-19"
+      },
+      {
+        "title": "Changi Airports sets up APEX to tackle airport pavement challenges from heavier aircraft and weather",
+        "link": "https://www.passengerterminaltoday.com/news/sustainability/changi-airports-sets-up-apex-to-tackle-airport-pavement-challenges-from-heavier-aircraft-and-weather.html",
+        "published": "Fri, 16 Oct 2026 12:09:33 +0000",
+        "source": "Passenger Terminal Today",
+        "first_seen": "2026-10-21"
+      },
+      {
+        "title": "Changi Airport brings Pokémon gaming, interactive displays and exclusive merchandise to travellers",
+        "link": "https://www.futuretravelexperience.com/2026/11/changi-airport-brings-pokemon-gaming-interactive-displays-and-exclusive-merchandise-to-travellers/",
+        "published": "Sun, 08 Nov 2026 15:51:00 +0000",
+        "source": "Future Travel Experience",
+        "first_seen": "2026-11-09"
+      },
+      {
+        "title": "ANA, Changi Airport Group, Singapore Airlines, Japan Airport Terminal, Cathay Pacific and AAHK recognised in FTE APAC Pioneer Awards 2026",
+        "link": "https://www.futuretravelexperience.com/2026/11/ana-changi-airport-group-singapore-airlines-japan-airport-terminal-cathay-pacific-and-aahk-recognised-in-fte-apac-pioneer-awards-2026/",
+        "published": "Wed, 18 Nov 2026 14:02:56 +0000",
+        "source": "Future Travel Experience",
+        "first_seen": "2026-11-18"
+      },
+      {
+        "title": "Western Sydney International to open premium lounge as Singapore Airlines launches service",
+        "link": "https://www.passengerterminaltoday.com/news/lounge/western-sydney-international-to-open-premium-lounge-as-singapore-airlines-launches-service.html",
+        "published": "Thu, 19 Nov 2026 14:17:32 +0000",
+        "source": "Passenger Terminal Today",
+        "first_seen": "2026-11-19"
       }
     ],
     "NA-US-PIT-TMP": [
@@ -1276,58 +1315,19 @@ window.AMI_SIGNALS = {
         "first_seen": "2026-12-04"
       }
     ],
-    "NA-US-LAX-LAMP": [
+    "NA-US-SNSA-IVANPAH": [
       {
-        "title": "5 minutes with John Ackerman, CEO of Los Angeles International Airport",
-        "link": "https://www.internationalairportreview.com/5-minutes-with-john-ackerman-ceo-of-los-angeles-international-airport/2136578.article",
-        "published": "",
-        "source": "International Airport Review (homepage)",
-        "first_seen": "2026-09-25"
+        "title": "Lighting upgrade at MEM delivering substantial energy savings",
+        "link": "https://airport-world.com/lighting-upgrade-at-mem-delivering-substantial-energy-savings/?utm_source=rss&utm_medium=rss&utm_campaign=lighting-upgrade-at-mem-delivering-substantial-energy-savings",
+        "published": "Thu, 22 Oct 2026 09:53:33 +0000",
+        "source": "Airport World",
+        "first_seen": "2026-10-22"
       },
       {
-        "title": "Los Angeles World Airports partners with local brands to transform its dining and retail offering at LAX",
-        "link": "https://www.futuretravelexperience.com/2026/11/los-angeles-world-airports-partners-with-local-brands-to-transform-its-dining-and-retail-offering-at-lax/",
-        "published": "Sun, 01 Nov 2026 15:20:25 +0000",
-        "source": "Future Travel Experience",
-        "first_seen": "2026-11-02"
-      }
-    ],
-    "NA-US-SEA-SCONC": [
-      {
-        "title": "Hudson-led joint venture awarded three duty-free locations as part of Seattle-Tacoma Airport expansion",
-        "link": "https://www.internationalairportreview.com/hudson-led-joint-venture-awarded-three-duty-free-locations-as-part-of-seattle-tacoma-airport-expansion/2136679.article",
-        "published": "",
-        "source": "International Airport Review (homepage)",
-        "first_seen": "2026-10-07"
-      },
-      {
-        "title": "Seattle-Tacoma plans major duty free expansion to enhance airport shopping experience",
-        "link": "https://www.futuretravelexperience.com/2026/10/seattle-tacoma-plans-major-duty-free-expansion-to-enhance-airport-shopping-experience/",
-        "published": "Sun, 11 Oct 2026 09:27:44 +0000",
-        "source": "Future Travel Experience",
-        "first_seen": "2026-10-11"
-      }
-    ],
-    "EU-NL-AMS-SOUTH": [
-      {
-        "title": "Schiphol airport to get house in order with five, nine-year contracts",
-        "link": "https://www.globalconstructionreview.com/schiphol-airport-to-get-house-in-order-with-five-nine-year-contracts/",
-        "published": "Tue, 06 Oct 2026 13:06:52 +0000",
-        "source": "Global Construction Review",
-        "first_seen": "2026-10-07"
-      },
-      {
-        "title": "NEW WEBINAR: Stop searching, start serving – PRM operations showcase from Amsterdam Airport",
-        "link": "https://www.passengerterminaltoday.com/news/accessibility/new-webinar-stop-searching-start-serving-prm-operations-showcase-from-amsterdam-airport.html",
-        "published": "Mon, 26 Oct 2026 10:42:02 +0000",
-        "source": "Passenger Terminal Today",
-        "first_seen": "2026-10-26"
-      },
-      {
-        "title": "Royal Schiphol Group seeks to raise Maastricht Aachen Airport stake to 80%",
-        "link": "https://www.passengerterminaltoday.com/news/operations-news/royal-schiphol-group-seeks-to-raise-maastricht-aachen-airport-stake-to-80.html",
-        "published": "Mon, 09 Nov 2026 16:31:57 +0000",
-        "source": "Passenger Terminal Today",
+        "title": "Detroit Metro to open North Cell Phone Lot ahead of holiday travel season",
+        "link": "https://airport-world.com/detroit-metro-to-open-north-cell-phone-lot-ahead-of-holiday-travel-season/?utm_source=rss&utm_medium=rss&utm_campaign=detroit-metro-to-open-north-cell-phone-lot-ahead-of-holiday-travel-season",
+        "published": "Tue, 10 Nov 2026 09:03:00 +0000",
+        "source": "Airport World",
         "first_seen": "2026-11-10"
       }
     ]
