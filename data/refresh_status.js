@@ -1,5 +1,5 @@
 window.AMI_REFRESH = {
-  "last_scan": "2026-12-15T00:09:08+00:00",
+  "last_scan": "2026-12-16T01:48:36+00:00",
   "scan_mode": "Automated feed scan (Refresh-Feeds.ps1) - candidates require analyst review",
   "schedule": "Daily (GitHub Actions)",
   "feeds": [
@@ -16,7 +16,7 @@ window.AMI_REFRESH = {
       "url": "https://www.internationalairportreview.com/",
       "kind": "html",
       "status": "200",
-      "items": 31,
+      "items": 34,
       "error": ""
     },
     {
@@ -116,12 +116,10 @@ window.AMI_REFRESH = {
       "error": "Response status code does not indicate success: 404 (Not Found)."
     }
   ],
-  "candidates_pending": 12,
-  "new_signals_this_run": 1,
+  "candidates_pending": 11,
+  "new_signals_this_run": 0,
   "new_unmatched_this_run": 0,
-  "projects_with_new_signals": [
-    "EU-GB-LGW-NR"
-  ],
+  "projects_with_new_signals": [],
   "stale_projects": [
     "EU-PL-CPK",
     "EU-ES-MAD-DORA3",
@@ -139,6 +137,7 @@ window.AMI_REFRESH = {
     "NA-MA-CMN-NT",
     "NA-EG-PROG-11",
     "NA-TN-TUN-EXP",
+    "CA-UZ-TAS-NEW",
     "CA-KG-FRU-TERM",
     "CA-GE-TBS-EXP",
     "CA-AM-EVN-EXP",
