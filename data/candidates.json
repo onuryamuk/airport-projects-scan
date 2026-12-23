@@ -1,5 +1,4 @@
 {
-  "generated": "2026-12-22T13:19:16",
   "candidates": [
     {
       "title": "United Airlines launches TSA’s One Stop Security service for connecting passengers",
@@ -20,6 +19,14 @@
         "AP-SG-SIN-T5"
       ],
       "note": "Review: is this a material development (new stage, award, value, date) or a republished item?"
+    },
+    {
+      "title": "Building a new airport: the challenge is the first week",
+      "link": "https://www.internationalairportreview.com/airport-operations-and-resilience/building-a-new-airport-the-challenge-is-the-first-week/2975377.article",
+      "published": "",
+      "source": "International Airport Review (homepage)",
+      "matched_projects": [],
+      "note": "Possible NEW project - not matched to any tracked record. Check scope and region before creating a record."
     },
     {
       "title": "5 minutes with John Ackerman, CEO of Los Angeles International Airport",
@@ -68,6 +75,17 @@
         "AU-NSW-WSI-OPEN"
       ],
       "note": "Review: is this a material development (new stage, award, value, date) or a republished item?"
+    },
+    {
+      "title": "ACI Airports Innovate 2026 kicks off in Barcelona with focus on AI, Net-Zero, and operational efficiency",
+      "link": "https://aci.aero/2026/11/23/aci-airports-innovate-2026-kicks-off-in-barcelona-with-focus-on-ai-net-zero-and-operational-efficiency/",
+      "published": "Mon, 23 Nov 2026 14:54:12 +0000",
+      "source": "ACI World",
+      "matched_projects": [
+        "EU-ES-BCN-DORA3"
+      ],
+      "note": "Review: is this a material development (new stage, award, value, date) or a republished item?"
     }
-  ]
+  ],
+  "generated": "2026-12-23T12:57:46"
 }
