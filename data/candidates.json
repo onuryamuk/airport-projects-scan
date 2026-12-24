@@ -1,4 +1,5 @@
 {
+  "generated": "2026-12-24T13:03:30",
   "candidates": [
     {
       "title": "United Airlines launches TSA’s One Stop Security service for connecting passengers",
@@ -75,17 +76,6 @@
         "AU-NSW-WSI-OPEN"
       ],
       "note": "Review: is this a material development (new stage, award, value, date) or a republished item?"
-    },
-    {
-      "title": "ACI Airports Innovate 2026 kicks off in Barcelona with focus on AI, Net-Zero, and operational efficiency",
-      "link": "https://aci.aero/2026/11/23/aci-airports-innovate-2026-kicks-off-in-barcelona-with-focus-on-ai-net-zero-and-operational-efficiency/",
-      "published": "Mon, 23 Nov 2026 14:54:12 +0000",
-      "source": "ACI World",
-      "matched_projects": [
-        "EU-ES-BCN-DORA3"
-      ],
-      "note": "Review: is this a material development (new stage, award, value, date) or a republished item?"
     }
-  ],
-  "generated": "2026-12-23T12:57:46"
+  ]
 }
