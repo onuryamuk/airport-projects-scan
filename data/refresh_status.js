@@ -1,5 +1,5 @@
 window.AMI_REFRESH = {
-  "last_scan": "2026-12-26T12:15:24+00:00",
+  "last_scan": "2026-12-27T12:29:09+00:00",
   "scan_mode": "Automated feed scan (Refresh-Feeds.ps1) - candidates require analyst review",
   "schedule": "Daily (GitHub Actions)",
   "feeds": [
@@ -31,9 +31,9 @@ window.AMI_REFRESH = {
       "name": "Airport World",
       "url": "https://www.airport-world.com/feed/",
       "kind": "rss",
-      "status": "ERROR",
-      "items": 0,
-      "error": "The SSL connection could not be established, see inner exception."
+      "status": "200",
+      "items": 10,
+      "error": ""
     },
     {
       "name": "Global Construction Review",
@@ -116,10 +116,13 @@ window.AMI_REFRESH = {
       "error": "Response status code does not indicate success: 404 (Not Found)."
     }
   ],
-  "candidates_pending": 9,
-  "new_signals_this_run": 0,
+  "candidates_pending": 11,
+  "new_signals_this_run": 2,
   "new_unmatched_this_run": 0,
-  "projects_with_new_signals": [],
+  "projects_with_new_signals": [
+    "NA-US-DFW-TF",
+    "AP-NZ-AKL-DJT"
+  ],
   "stale_projects": [
     "EU-PL-CPK",
     "EU-ES-MAD-DORA3",

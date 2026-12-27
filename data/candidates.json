@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26T12:15:24",
+  "generated": "2026-12-27T12:29:09",
   "candidates": [
     {
       "title": "United Airlines launches TSA’s One Stop Security service for connecting passengers",
@@ -46,6 +46,26 @@
       "source": "International Airport Review (homepage)",
       "matched_projects": [
         "NA-US-PIT-TMP"
+      ],
+      "note": "Review: is this a material development (new stage, award, value, date) or a republished item?"
+    },
+    {
+      "title": "How DFW prepares its terminals for peak travel season",
+      "link": "https://airport-world.com/how-dfw-prepares-its-terminals-for-peak-travel-season/?utm_source=rss&utm_medium=rss&utm_campaign=how-dfw-prepares-its-terminals-for-peak-travel-season",
+      "published": "Thu, 24 Dec 2026 08:00:01 +0000",
+      "source": "Airport World",
+      "matched_projects": [
+        "NA-US-DFW-TF"
+      ],
+      "note": "Review: is this a material development (new stage, award, value, date) or a republished item?"
+    },
+    {
+      "title": "Auckland Airport unveils transformed duty free offering",
+      "link": "https://airport-world.com/auckland-airport-unveils-transformed-duty-free-offering/?utm_source=rss&utm_medium=rss&utm_campaign=auckland-airport-unveils-transformed-duty-free-offering",
+      "published": "Wed, 16 Dec 2026 16:48:53 +0000",
+      "source": "Airport World",
+      "matched_projects": [
+        "AP-NZ-AKL-DJT"
       ],
       "note": "Review: is this a material development (new stage, award, value, date) or a republished item?"
     },
