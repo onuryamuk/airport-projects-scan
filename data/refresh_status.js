@@ -1,5 +1,5 @@
 window.AMI_REFRESH = {
-  "last_scan": "2026-12-31T13:45:43+00:00",
+  "last_scan": "2027-01-01T14:19:49+00:00",
   "scan_mode": "Automated feed scan (Refresh-Feeds.ps1) - candidates require analyst review",
   "schedule": "Daily (GitHub Actions)",
   "feeds": [
@@ -117,12 +117,9 @@ window.AMI_REFRESH = {
     }
   ],
   "candidates_pending": 12,
-  "new_signals_this_run": 2,
+  "new_signals_this_run": 0,
   "new_unmatched_this_run": 0,
-  "projects_with_new_signals": [
-    "AP-IN-NIA-P1",
-    "NA-US-SEA-SCONC"
-  ],
+  "projects_with_new_signals": [],
   "stale_projects": [
     "EU-PL-CPK",
     "EU-ES-MAD-DORA3",
