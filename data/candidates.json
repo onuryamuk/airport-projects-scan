@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01T14:19:49",
+  "generated": "2027-01-02T12:53:14",
   "candidates": [
     {
       "title": "United Airlines launches TSA’s One Stop Security service for connecting passengers",
@@ -104,6 +104,34 @@
       "source": "Global Construction Review",
       "matched_projects": [
         "AU-NSW-WSI-OPEN"
+      ],
+      "note": "Review: is this a material development (new stage, award, value, date) or a republished item?"
+    },
+    {
+      "title": "PANYNJ advances Newark Liberty transformation with $230m investment in new Terminal B",
+      "link": "https://www.futuretravelexperience.com/2027/01/panynj-advances-newark-liberty-transformation-with-230m-investment-in-new-terminal-b/",
+      "published": "Fri, 01 Jan 2027 21:06:21 +0000",
+      "source": "Future Travel Experience",
+      "matched_projects": [],
+      "note": "Possible NEW project - not matched to any tracked record. Check scope and region before creating a record."
+    },
+    {
+      "title": "Auckland Airport unveils transformed duty free retail experience with Lagardère Travel Retail",
+      "link": "https://www.futuretravelexperience.com/2027/01/auckland-airport-unveils-transformed-duty-free-retail-experience-with-lagardere-travel-retail/",
+      "published": "Fri, 01 Jan 2027 21:01:01 +0000",
+      "source": "Future Travel Experience",
+      "matched_projects": [
+        "AP-NZ-AKL-DJT"
+      ],
+      "note": "Review: is this a material development (new stage, award, value, date) or a republished item?"
+    },
+    {
+      "title": "Heathrow partners with Boldyn Networks to deliver shared 5G connectivity across airport",
+      "link": "https://www.futuretravelexperience.com/2027/01/heathrow-partners-with-boldyn-networks-to-deliver-shared-5g-connectivity-across-airport/",
+      "published": "Fri, 01 Jan 2027 20:45:16 +0000",
+      "source": "Future Travel Experience",
+      "matched_projects": [
+        "EU-GB-LHR-R3"
       ],
       "note": "Review: is this a material development (new stage, award, value, date) or a republished item?"
     },
